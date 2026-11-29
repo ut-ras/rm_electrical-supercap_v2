@@ -86,11 +86,11 @@
           ""
         ],
         [
-          "clearance|130040000|85217422|0b0bd51a-f79f-4661-b352-65cc4a2d038a|f0c4cb23-9fda-4e17-8e6c-662db84d3fb0",
-          "inherent to footprint"
+          "clearance|130165000|83292422|201dab71-f737-442c-b150-66c025f515e5|ef4ef630-50ff-4f8b-8c45-2623322b020f",
+          ""
         ],
         [
-          "clearance|130165000|83292422|201dab71-f737-442c-b150-66c025f515e5|ef4ef630-50ff-4f8b-8c45-2623322b020f",
+          "clearance|130165000|85342422|f0c4cb23-9fda-4e17-8e6c-662db84d3fb0|0b0bd51a-f79f-4661-b352-65cc4a2d038a",
           ""
         ],
         [
@@ -143,6 +143,18 @@
         ],
         [
           "silk_over_copper|118772654|95017922|a05fc697-eba4-4475-965b-dad9edc1324b|877dd591-9cbf-4493-b5d4-98cb74ebfc7a",
+          ""
+        ],
+        [
+          "silk_over_copper|131237501|102800000|01074d35-464f-489d-b7f5-23280ca01c4f|af8da749-4de2-4a24-af97-943d4960fce6",
+          ""
+        ],
+        [
+          "silk_over_copper|131237501|104400000|01074d35-464f-489d-b7f5-23280ca01c4f|12d65ea4-7576-4188-b02b-ddec148bf76e",
+          ""
+        ],
+        [
+          "silk_overlap|131237501|103508767|01074d35-464f-489d-b7f5-23280ca01c4f|2e2fe9fe-53e3-4b34-b9c5-5c5408c8f059",
           ""
         ]
       ],
