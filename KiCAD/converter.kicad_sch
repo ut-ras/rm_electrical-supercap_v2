@@ -3385,7 +3385,7 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board no)
 		(in_pos_files yes)
 		(dnp no)
@@ -3424,7 +3424,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.mouser.com/datasheet/3/6118/1/hsb01_080808.pdf"
+		(property "Datasheet" ""
 			(at 52.3748 121.285 0)
 			(hide yes)
 			(show_name no)
@@ -3457,7 +3457,7 @@
 				)
 			)
 		)
-		(property "Mouser Part Number" "490-HSB01-080808 "
+		(property "Mouser Part Number" ""
 			(at 52.07 121.285 0)
 			(hide yes)
 			(show_name no)
@@ -3571,7 +3571,7 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
@@ -3749,7 +3749,7 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
@@ -3790,7 +3790,7 @@
 				(justify left)
 			)
 		)
-		(property "Datasheet" "https://www.infineon.com/dgdl/Infineon-BSB013NE2LXI-DS-v02_04-en.pdf?fileId=db3a30432e398416012e47a158802577"
+		(property "Datasheet" ""
 			(at 106.045 74.93 0)
 			(hide yes)
 			(show_name no)
@@ -3824,7 +3824,7 @@
 				)
 			)
 		)
-		(property "Mouser Part Number" "726-IQE020N04LM6CGSC "
+		(property "Mouser Part Number" ""
 			(at 100.965 71.12 0)
 			(hide yes)
 			(show_name no)
@@ -3996,7 +3996,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://weblib.samsungsem.com/mlcc/mlcc-ec-data-sheet.do?partNumber=CL10A475KO8NNN"
+		(property "Datasheet" "https://product.tdk.com/system/files/dam/doc/product/capacitor/ceramic/mlcc/catalog/mlcc_commercial_general_en.pdf"
 			(at 87.63 126.365 0)
 			(hide yes)
 			(show_name no)
@@ -4029,7 +4029,7 @@
 				)
 			)
 		)
-		(property "Manufacturer_Part_Number" "CL10A475KO8NNNC"
+		(property "Manufacturer_Part_Number" "C2012X7R1V475K125AC"
 			(at 87.63 126.365 0)
 			(hide yes)
 			(show_name no)
@@ -4040,7 +4040,7 @@
 				)
 			)
 		)
-		(property "Mouser Part Number" "187-CL10A475KO8NNNC"
+		(property "Mouser Part Number" ""
 			(at 87.63 126.365 0)
 			(hide yes)
 			(show_name no)
@@ -4051,7 +4051,7 @@
 				)
 			)
 		)
-		(property "Digi-Key Part Number" ""
+		(property "Digi-Key Part Number" "445-7555-1-ND"
 			(at 87.63 126.365 0)
 			(hide yes)
 			(show_name no)
@@ -4231,7 +4231,7 @@
 				)
 			)
 		)
-		(property "Mouser Part Number" "187-CL32B106KMVNNWE "
+		(property "Mouser Part Number" ""
 			(at 79.375 52.07 0)
 			(hide yes)
 			(show_name no)
@@ -4298,7 +4298,7 @@
 				(justify left)
 			)
 		)
-		(property "Digi-Key Part Number" ""
+		(property "Digi-Key Part Number" "1276-7053-1-ND"
 			(at 79.375 52.07 0)
 			(hide yes)
 			(show_name no)
@@ -4661,7 +4661,7 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board no)
 		(in_pos_files yes)
 		(dnp no)
@@ -4700,7 +4700,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.mouser.com/datasheet/3/6118/1/hsb01_080808.pdf"
+		(property "Datasheet" ""
 			(at 52.3748 131.445 0)
 			(hide yes)
 			(show_name no)
@@ -4733,7 +4733,7 @@
 				)
 			)
 		)
-		(property "Mouser Part Number" "490-HSB01-080808 "
+		(property "Mouser Part Number" ""
 			(at 52.07 131.445 0)
 			(hide yes)
 			(show_name no)
@@ -4847,7 +4847,7 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
@@ -4888,7 +4888,7 @@
 				(justify left)
 			)
 		)
-		(property "Datasheet" "https://www.infineon.com/dgdl/Infineon-BSB013NE2LXI-DS-v02_04-en.pdf?fileId=db3a30432e398416012e47a158802577"
+		(property "Datasheet" ""
 			(at 106.045 58.42 0)
 			(hide yes)
 			(show_name no)
@@ -4922,7 +4922,7 @@
 				)
 			)
 		)
-		(property "Mouser Part Number" "726-IQE020N04LM6CGSC "
+		(property "Mouser Part Number" ""
 			(at 100.965 54.61 0)
 			(hide yes)
 			(show_name no)
@@ -5062,7 +5062,7 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board no)
 		(in_pos_files yes)
 		(dnp no)
@@ -5101,7 +5101,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.mouser.com/datasheet/3/6118/1/hsb01_080808.pdf"
+		(property "Datasheet" ""
 			(at 52.3748 110.49 0)
 			(hide yes)
 			(show_name no)
@@ -5134,7 +5134,7 @@
 				)
 			)
 		)
-		(property "Mouser Part Number" "490-HSB01-080808 "
+		(property "Mouser Part Number" ""
 			(at 52.07 110.49 0)
 			(hide yes)
 			(show_name no)
@@ -5404,7 +5404,7 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
@@ -5642,7 +5642,7 @@
 				)
 			)
 		)
-		(property "Mouser Part Number" "187-CL32B106KMVNNWE "
+		(property "Mouser Part Number" ""
 			(at 175.26 50.8 0)
 			(hide yes)
 			(show_name no)
@@ -5709,7 +5709,7 @@
 				(justify left)
 			)
 		)
-		(property "Digi-Key Part Number" ""
+		(property "Digi-Key Part Number" "1276-7053-1-ND"
 			(at 175.26 50.8 0)
 			(hide yes)
 			(show_name no)
@@ -6309,7 +6309,7 @@
 				)
 			)
 		)
-		(property "Mouser Part Number" "710-74437636352702"
+		(property "Mouser Part Number" "710-74437636352702 "
 			(at 122.555 62.23 90)
 			(hide yes)
 			(show_name no)
@@ -6545,7 +6545,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://weblib.samsungsem.com/mlcc/mlcc-ec-data-sheet.do?partNumber=CL10A475KO8NNN"
+		(property "Datasheet" "https://product.tdk.com/system/files/dam/doc/product/capacitor/ceramic/mlcc/catalog/mlcc_commercial_general_en.pdf"
 			(at 87.63 104.775 0)
 			(hide yes)
 			(show_name no)
@@ -6578,7 +6578,7 @@
 				)
 			)
 		)
-		(property "Manufacturer_Part_Number" "CL10A475KO8NNNC"
+		(property "Manufacturer_Part_Number" "C2012X7R1V475K125AC"
 			(at 87.63 104.775 0)
 			(hide yes)
 			(show_name no)
@@ -6589,7 +6589,7 @@
 				)
 			)
 		)
-		(property "Mouser Part Number" "187-CL10A475KO8NNNC"
+		(property "Mouser Part Number" ""
 			(at 87.63 104.775 0)
 			(hide yes)
 			(show_name no)
@@ -6600,7 +6600,7 @@
 				)
 			)
 		)
-		(property "Digi-Key Part Number" ""
+		(property "Digi-Key Part Number" "445-7555-1-ND"
 			(at 87.63 104.775 0)
 			(hide yes)
 			(show_name no)
@@ -6781,7 +6781,7 @@
 				)
 			)
 		)
-		(property "Manufacturer_Part_Number" "963-MAJCT168BB7105KT"
+		(property "Manufacturer_Part_Number" "GCM188R71E105KA64D "
 			(at 140.335 125.095 0)
 			(hide yes)
 			(show_name no)
@@ -7244,7 +7244,7 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
@@ -7285,7 +7285,7 @@
 				(justify left)
 			)
 		)
-		(property "Datasheet" "https://www.infineon.com/dgdl/Infineon-BSB013NE2LXI-DS-v02_04-en.pdf?fileId=db3a30432e398416012e47a158802577"
+		(property "Datasheet" ""
 			(at 163.83 58.42 0)
 			(hide yes)
 			(show_name no)
@@ -7319,7 +7319,7 @@
 				)
 			)
 		)
-		(property "Mouser Part Number" "726-IQE020N04LM6CGSC "
+		(property "Mouser Part Number" ""
 			(at 158.75 54.61 0)
 			(hide yes)
 			(show_name no)
@@ -7513,7 +7513,7 @@
 				)
 			)
 		)
-		(property "Mouser Part Number" "187-CL32B106KMVNNWE "
+		(property "Mouser Part Number" ""
 			(at 56.515 52.07 0)
 			(hide yes)
 			(show_name no)
@@ -7580,7 +7580,7 @@
 				(justify left)
 			)
 		)
-		(property "Digi-Key Part Number" ""
+		(property "Digi-Key Part Number" "1276-7053-1-ND"
 			(at 56.515 52.07 0)
 			(hide yes)
 			(show_name no)
@@ -7760,7 +7760,7 @@
 				)
 			)
 		)
-		(property "Mouser Part Number" "187-CL32B106KMVNNWE "
+		(property "Mouser Part Number" ""
 			(at 67.945 52.07 0)
 			(hide yes)
 			(show_name no)
@@ -7827,7 +7827,7 @@
 				(justify left)
 			)
 		)
-		(property "Digi-Key Part Number" ""
+		(property "Digi-Key Part Number" "1276-7053-1-ND"
 			(at 67.945 52.07 0)
 			(hide yes)
 			(show_name no)
@@ -8021,7 +8021,7 @@
 				(justify left top)
 			)
 		)
-		(property "Mouser Part Number" "726-2EDL8124GXUMA1 "
+		(property "Mouser Part Number" ""
 			(at 126.365 595.885 0)
 			(hide yes)
 			(show_name no)
@@ -8157,6 +8157,17 @@
 				)
 			)
 		)
+		(property "Digi-Key Part Number" "448-2EDL8124GXUMA1CT-ND"
+			(at 114.935 104.14 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "[7,9]"
 			(uuid "4410e15f-349a-4f93-95a6-37e5c2903195")
 		)
@@ -8257,7 +8268,7 @@
 				)
 			)
 		)
-		(property "Manufacturer_Part_Number" "963-MAJCT168BB7105KT"
+		(property "Manufacturer_Part_Number" "GCM188R71E105KA64D "
 			(at 140.335 103.505 0)
 			(hide yes)
 			(show_name no)
@@ -8399,7 +8410,7 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
@@ -8577,7 +8588,7 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
@@ -8618,7 +8629,7 @@
 				(justify left)
 			)
 		)
-		(property "Datasheet" "https://www.infineon.com/dgdl/Infineon-BSB013NE2LXI-DS-v02_04-en.pdf?fileId=db3a30432e398416012e47a158802577"
+		(property "Datasheet" ""
 			(at 163.83 74.93 0)
 			(hide yes)
 			(show_name no)
@@ -8652,7 +8663,7 @@
 				)
 			)
 		)
-		(property "Mouser Part Number" "726-IQE020N04LM6CGSC "
+		(property "Mouser Part Number" ""
 			(at 158.75 71.12 0)
 			(hide yes)
 			(show_name no)
@@ -8786,7 +8797,7 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
@@ -8964,7 +8975,7 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board no)
 		(in_pos_files yes)
 		(dnp no)
@@ -9003,7 +9014,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.mouser.com/datasheet/3/6118/1/hsb01_080808.pdf"
+		(property "Datasheet" ""
 			(at 52.3748 100.965 0)
 			(hide yes)
 			(show_name no)
@@ -9036,7 +9047,7 @@
 				)
 			)
 		)
-		(property "Mouser Part Number" "490-HSB01-080808 "
+		(property "Mouser Part Number" ""
 			(at 52.07 100.965 0)
 			(hide yes)
 			(show_name no)
@@ -9150,7 +9161,7 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
@@ -9388,7 +9399,7 @@
 				)
 			)
 		)
-		(property "Mouser Part Number" "187-CL32B106KMVNNWE "
+		(property "Mouser Part Number" ""
 			(at 198.12 50.8 0)
 			(hide yes)
 			(show_name no)
@@ -9455,7 +9466,7 @@
 				(justify left)
 			)
 		)
-		(property "Digi-Key Part Number" ""
+		(property "Digi-Key Part Number" "1276-7053-1-ND"
 			(at 198.12 50.8 0)
 			(hide yes)
 			(show_name no)
@@ -9648,7 +9659,7 @@
 				(justify left top)
 			)
 		)
-		(property "Mouser Part Number" "726-2EDL8124GXUMA1 "
+		(property "Mouser Part Number" ""
 			(at 126.365 617.475 0)
 			(hide yes)
 			(show_name no)
@@ -9784,6 +9795,17 @@
 				)
 			)
 		)
+		(property "Digi-Key Part Number" "448-2EDL8124GXUMA1CT-ND"
+			(at 114.935 125.73 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "[7,9]"
 			(uuid "cc042984-9a67-48d1-856f-a6ec1038c1fc")
 		)
@@ -9883,7 +9905,7 @@
 				)
 			)
 		)
-		(property "Mouser Part Number" "187-CL32B106KMVNNWE "
+		(property "Mouser Part Number" ""
 			(at 186.69 50.8 0)
 			(hide yes)
 			(show_name no)
@@ -9950,7 +9972,7 @@
 				(justify left)
 			)
 		)
-		(property "Digi-Key Part Number" ""
+		(property "Digi-Key Part Number" "1276-7053-1-ND"
 			(at 186.69 50.8 0)
 			(hide yes)
 			(show_name no)
@@ -10397,7 +10419,7 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
@@ -10731,7 +10753,7 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)

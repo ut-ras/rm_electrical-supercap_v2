@@ -78,19 +78,7 @@
       ],
       "drc_exclusions": [
         [
-          "clearance|105418651|91154073|9a55954a-0a79-4a19-9dce-1182b37b4d23|a6d3647c-d99c-45f0-82eb-e2f5e8f49391",
-          "inherent to footprint"
-        ],
-        [
           "clearance|105543651|89229073|9b6134ca-7c23-4a11-ac7a-2aa37292c3ac|b24b373c-874e-4188-9669-e31e01b84cdc",
-          ""
-        ],
-        [
-          "clearance|130165000|83292422|201dab71-f737-442c-b150-66c025f515e5|ef4ef630-50ff-4f8b-8c45-2623322b020f",
-          ""
-        ],
-        [
-          "clearance|130165000|85342422|f0c4cb23-9fda-4e17-8e6c-662db84d3fb0|0b0bd51a-f79f-4661-b352-65cc4a2d038a",
           ""
         ],
         [
@@ -673,7 +661,7 @@
       "method": 0,
       "sort_order": 0
     },
-    "bom_export_filename": "bom\\Supercap from schematic.csv",
+    "bom_export_filename": "${PROJECTNAME}.csv",
     "bom_fmt_presets": [],
     "bom_fmt_settings": {
       "field_delimiter": ",",
@@ -782,7 +770,7 @@
           "group_by": false,
           "label": "Height",
           "name": "Height",
-          "show": true
+          "show": false
         },
         {
           "group_by": false,
@@ -818,7 +806,7 @@
           "group_by": false,
           "label": "Manufacturer",
           "name": "Manufacturer",
-          "show": true
+          "show": false
         },
         {
           "group_by": false,
@@ -850,7 +838,7 @@
       "include_excluded_from_bom": true,
       "name": "",
       "sort_asc": false,
-      "sort_field": "${EXCLUDE_FROM_BOM}"
+      "sort_field": "Reference"
     },
     "bus_aliases": {},
     "connection_grid_size": 50.0,

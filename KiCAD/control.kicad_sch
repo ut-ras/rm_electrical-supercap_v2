@@ -5892,7 +5892,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.mouser.com/catalog/specsheets/Taiyo%20Yuden_1102023_MC_mlcc_all_e.pdf"
+		(property "Datasheet" "https://yageogroup.com/content/datasheet/asset/file/KEM_C1002_X7R_SMD"
 			(at 140.97 88.265 0)
 			(hide yes)
 			(show_name no)
@@ -5925,7 +5925,7 @@
 				)
 			)
 		)
-		(property "Manufacturer_Part_Number" "MCAST168SB5104KTNA01"
+		(property "Manufacturer_Part_Number" "C0603C104K5RACTU "
 			(at 140.97 88.265 0)
 			(hide yes)
 			(show_name no)
@@ -5936,7 +5936,7 @@
 				)
 			)
 		)
-		(property "Mouser Part Number" "963-MCAST168SB5104KT"
+		(property "Mouser Part Number" ""
 			(at 140.97 88.265 0)
 			(hide yes)
 			(show_name no)
@@ -5947,7 +5947,7 @@
 				)
 			)
 		)
-		(property "Digi-Key Part Number" ""
+		(property "Digi-Key Part Number" "399-C0603C104K5RACTUCT-ND"
 			(at 140.97 88.265 0)
 			(hide yes)
 			(show_name no)
@@ -6160,7 +6160,7 @@
 				)
 			)
 		)
-		(property "Value" "127k"
+		(property "Value" "140k"
 			(at 69.596 64.516 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6181,7 +6181,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.te.com/commerce/DocumentDelivery/DDEController?Action=srchrtrv&DocNm=1773204-3&DocType=Data%20Sheet&DocLang=English&PartCntxt=1-2176339-3&DocFormat=pdf"
+		(property "Datasheet" "https://yageogroup.com/content/datasheet/asset/file/PYU-RT_1-TO-0-01_ROHS_L"
 			(at 69.85 60.96 0)
 			(hide yes)
 			(show_name no)
@@ -6203,7 +6203,7 @@
 				)
 			)
 		)
-		(property "Manufacturer_Part_Number" "CRGCQ0603F100R"
+		(property "Manufacturer_Part_Number" "RT0603BRD07140KL "
 			(at 69.85 60.96 0)
 			(hide yes)
 			(show_name no)
@@ -6214,7 +6214,7 @@
 				)
 			)
 		)
-		(property "Mouser Part Number" "279-CRGCQ0603F100R"
+		(property "Mouser Part Number" ""
 			(at 69.85 60.96 0)
 			(hide yes)
 			(show_name no)
@@ -6225,7 +6225,7 @@
 				)
 			)
 		)
-		(property "Digi-Key Part Number" ""
+		(property "Digi-Key Part Number" "YAG4474CT-ND"
 			(at 69.85 60.96 90)
 			(hide yes)
 			(show_name no)
@@ -6383,7 +6383,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.mouser.com/datasheet/3/5926/1/KGM_X7R.pdf"
+		(property "Datasheet" "https://datasheets.kyocera-avx.com/KGM_X7R.pdf"
 			(at 31.115 99.06 0)
 			(hide yes)
 			(show_name no)
@@ -6427,7 +6427,7 @@
 				)
 			)
 		)
-		(property "Mouser Part Number" "581-0603YC104M "
+		(property "Mouser Part Number" ""
 			(at 31.115 99.06 0)
 			(hide yes)
 			(show_name no)
@@ -6438,7 +6438,7 @@
 				)
 			)
 		)
-		(property "Digi-Key Part Number" ""
+		(property "Digi-Key Part Number" "478-KGM15AR71C104MTCT-ND"
 			(at 31.115 99.06 0)
 			(hide yes)
 			(show_name no)
@@ -6783,6 +6783,28 @@
 				)
 			)
 		)
+		(property "Digi-Key Part Number" "296-M0G3507QDGS32RQ1CT-ND"
+			(at 72.39 127 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Part_Number" "M0G3507QDGS32RQ1 "
+			(at 72.39 127 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "16"
 			(uuid "e43047cd-e1aa-4a23-a998-49a47a6c9683")
 		)
@@ -6932,7 +6954,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.te.com/commerce/DocumentDelivery/DDEController?Action=srchrtrv&DocNm=1773204-3&DocType=Data%20Sheet&DocLang=English&PartCntxt=1-2176339-3&DocFormat=pdf"
+		(property "Datasheet" "https://www.te.com/commerce/DocumentDelivery/DDEController?Action=srchrtrv&DocNm=1773204-3&DocType=Data%20Sheet&DocLang=English&DocFormat=pdf&PartCntxt=4-2176338-3"
 			(at 220.345 86.36 0)
 			(hide yes)
 			(show_name no)
@@ -6965,7 +6987,7 @@
 				)
 			)
 		)
-		(property "Mouser Part Number" "279-CRGCQ0603F100R"
+		(property "Mouser Part Number" ""
 			(at 220.345 86.36 0)
 			(hide yes)
 			(show_name no)
@@ -6976,7 +6998,7 @@
 				)
 			)
 		)
-		(property "Digi-Key Part Number" ""
+		(property "Digi-Key Part Number" "A129676CT-ND"
 			(at 220.345 86.36 90)
 			(hide yes)
 			(show_name no)
@@ -7365,7 +7387,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "http://www.ti.com/lit/ds/symlink/tlv172.pdf"
+		(property "Datasheet" "https://www.infineon.com/assets/row/public/documents/24/49/infineon-2edl8x2x-datasheet-en.pdf"
 			(at 66.04 44.45 0)
 			(hide yes)
 			(show_name no)
@@ -7377,6 +7399,28 @@
 			)
 		)
 		(property "Description" "Low-power Operational Amplifier, SOT-353"
+			(at 66.04 44.45 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Part_Number" "TLV9041IDBVR  "
+			(at 66.04 44.45 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Digi-Key Part Number" "296-TLV9041IDBVRCT-ND"
 			(at 66.04 44.45 0)
 			(hide yes)
 			(show_name no)
@@ -7455,7 +7499,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.mouser.com/catalog/specsheets/Taiyo%20Yuden_1102023_MC_mlcc_all_e.pdf"
+		(property "Datasheet" "https://datasheets.kyocera-avx.com/KGM_X7R.pdf"
 			(at 130.81 35.56 0)
 			(hide yes)
 			(show_name no)
@@ -7488,7 +7532,7 @@
 				)
 			)
 		)
-		(property "Manufacturer_Part_Number" "MCAST168SB5104KTNA01"
+		(property "Manufacturer_Part_Number" "0603YC104MAT2A "
 			(at 130.81 35.56 0)
 			(hide yes)
 			(show_name no)
@@ -7499,7 +7543,7 @@
 				)
 			)
 		)
-		(property "Mouser Part Number" "963-MCAST168SB5104KT"
+		(property "Mouser Part Number" ""
 			(at 130.81 35.56 0)
 			(hide yes)
 			(show_name no)
@@ -7510,7 +7554,7 @@
 				)
 			)
 		)
-		(property "Digi-Key Part Number" ""
+		(property "Digi-Key Part Number" "478-KGM15AR71C104MTCT-ND"
 			(at 130.81 35.56 0)
 			(hide yes)
 			(show_name no)
@@ -7746,7 +7790,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://weblib.samsungsem.com/mlcc/mlcc-ec-data-sheet.do?partNumber=CL10B474KO8NNN"
+		(property "Datasheet" "https://mm.digikey.com/Volume0/opasdata/d220001/medias/docus/1240/CL10B474KO8NNND_Spec.pdf"
 			(at 18.415 137.16 0)
 			(hide yes)
 			(show_name no)
@@ -7790,7 +7834,7 @@
 				)
 			)
 		)
-		(property "Mouser Part Number" "187-CL10B474KO8NNND"
+		(property "Mouser Part Number" ""
 			(at 18.415 137.16 0)
 			(hide yes)
 			(show_name no)
@@ -7801,7 +7845,7 @@
 				)
 			)
 		)
-		(property "Digi-Key Part Number" ""
+		(property "Digi-Key Part Number" "1276-CL10B474KO8NNNDCT-ND"
 			(at 18.415 137.16 0)
 			(hide yes)
 			(show_name no)
@@ -8037,7 +8081,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.mouser.com/datasheet/3/76/1/GRM155R60G106ME01-01A.pdf"
+		(property "Datasheet" "https://pim.murata.com/asset/pim4/ceramicCapacitorSMD/GRM155R60G106ME01-01A-EN_PDF_CERAMICCAPACITORSMD"
 			(at 40.005 147.32 0)
 			(hide yes)
 			(show_name no)
@@ -8070,7 +8114,7 @@
 				)
 			)
 		)
-		(property "Manufacturer_Part_Number" "GRM155R60G106ME01D "
+		(property "Manufacturer_Part_Number" "GRM155R60G106ME01D  "
 			(at 40.005 147.32 0)
 			(hide yes)
 			(show_name no)
@@ -8081,7 +8125,7 @@
 				)
 			)
 		)
-		(property "Mouser Part Number" "81-GRM155R60G106ME1D "
+		(property "Mouser Part Number" ""
 			(at 40.005 147.32 0)
 			(hide yes)
 			(show_name no)
@@ -8092,7 +8136,7 @@
 				)
 			)
 		)
-		(property "Digi-Key Part Number" ""
+		(property "Digi-Key Part Number" "490-GRM155R60G106ME01DCT-ND"
 			(at 40.005 147.32 0)
 			(hide yes)
 			(show_name no)
@@ -8330,7 +8374,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.mouser.com/datasheet/3/508/1/UPY_GPHC_X7R_6_3V_TO_250V.pdf"
+		(property "Datasheet" "https://yageogroup.com/content/datasheet/asset/file/UPY-GPHC_X7R_6_3V-TO-250V"
 			(at 223.52 109.855 0)
 			(hide yes)
 			(show_name no)
@@ -8374,7 +8418,7 @@
 				)
 			)
 		)
-		(property "Mouser Part Number" "603-CC0603JR7R7BB102"
+		(property "Mouser Part Number" ""
 			(at 223.52 109.855 0)
 			(hide yes)
 			(show_name no)
@@ -8385,7 +8429,7 @@
 				)
 			)
 		)
-		(property "Digi-Key Part Number" ""
+		(property "Digi-Key Part Number" "13-CC0603JRX7R7BB102CT-ND"
 			(at 223.52 109.855 0)
 			(hide yes)
 			(show_name no)
@@ -8544,7 +8588,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.mouser.com/datasheet/3/80/46/ENG_DS_1773204_3_B2.pdf"
+		(property "Datasheet" "https://yageogroup.com/content/datasheet/asset/file/PYU-RT_1-TO-0-01_ROHS_L"
 			(at 67.945 95.25 0)
 			(hide yes)
 			(show_name no)
@@ -8566,7 +8610,7 @@
 				)
 			)
 		)
-		(property "Manufacturer_Part_Number" "CRGCQ0603J1K0"
+		(property "Manufacturer_Part_Number" "RT0603BRD0716K5L "
 			(at 67.945 95.25 0)
 			(hide yes)
 			(show_name no)
@@ -8577,7 +8621,7 @@
 				)
 			)
 		)
-		(property "Mouser Part Number" "279-CRGCQ0603J1K0 "
+		(property "Mouser Part Number" ""
 			(at 67.945 95.25 0)
 			(hide yes)
 			(show_name no)
@@ -8588,7 +8632,7 @@
 				)
 			)
 		)
-		(property "Digi-Key Part Number" ""
+		(property "Digi-Key Part Number" "YAG1544CT-ND"
 			(at 67.945 95.25 90)
 			(hide yes)
 			(show_name no)
@@ -8824,7 +8868,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.mouser.com/datasheet/3/5926/1/KGM_Series_e.pdf"
+		(property "Datasheet" "https://mm.digikey.com/Volume0/opasdata/d220001/medias/docus/609/CL05B104KP5NNNC_Spec.pdf"
 			(at 32.385 147.32 0)
 			(hide yes)
 			(show_name no)
@@ -8857,7 +8901,7 @@
 				)
 			)
 		)
-		(property "Manufacturer_Part_Number" "KGM05AR71C104JH"
+		(property "Manufacturer_Part_Number" "CL05B104KP5NNNC "
 			(at 32.385 147.32 0)
 			(hide yes)
 			(show_name no)
@@ -8868,7 +8912,7 @@
 				)
 			)
 		)
-		(property "Mouser Part Number" "581-KGM05AR71C104JH "
+		(property "Mouser Part Number" ""
 			(at 32.385 147.32 0)
 			(hide yes)
 			(show_name no)
@@ -8879,7 +8923,7 @@
 				)
 			)
 		)
-		(property "Digi-Key Part Number" ""
+		(property "Digi-Key Part Number" "1276-1002-1-ND"
 			(at 32.385 147.32 0)
 			(hide yes)
 			(show_name no)
@@ -9016,7 +9060,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "100"
+		(property "Value" "16.5k"
 			(at 166.37 33.0199 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9038,7 +9082,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.te.com/commerce/DocumentDelivery/DDEController?Action=srchrtrv&DocNm=1773204-3&DocType=Data%20Sheet&DocLang=English&PartCntxt=1-2176339-3&DocFormat=pdf"
+		(property "Datasheet" "https://yageogroup.com/content/datasheet/asset/file/PYU-RT_1-TO-0-01_ROHS_L"
 			(at 163.83 31.75 0)
 			(hide yes)
 			(show_name no)
@@ -9060,7 +9104,7 @@
 				)
 			)
 		)
-		(property "Manufacturer_Part_Number" "CRGCQ0603F100R"
+		(property "Manufacturer_Part_Number" "RT0603BRD0716K5L "
 			(at 163.83 31.75 0)
 			(hide yes)
 			(show_name no)
@@ -9071,7 +9115,7 @@
 				)
 			)
 		)
-		(property "Mouser Part Number" "279-CRGCQ0603F100R"
+		(property "Mouser Part Number" ""
 			(at 163.83 31.75 0)
 			(hide yes)
 			(show_name no)
@@ -9082,7 +9126,7 @@
 				)
 			)
 		)
-		(property "Digi-Key Part Number" ""
+		(property "Digi-Key Part Number" "YAG1544CT-ND"
 			(at 163.83 31.75 0)
 			(hide yes)
 			(show_name no)
@@ -9238,7 +9282,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.te.com/commerce/DocumentDelivery/DDEController?Action=srchrtrv&DocNm=1773204-3&DocType=Data%20Sheet&DocLang=English&PartCntxt=1-2176339-3&DocFormat=pdf"
+		(property "Datasheet" "https://yageogroup.com/content/datasheet/asset/file/PYU-RT_1-TO-0-01_ROHS_L"
 			(at 44.45 58.42 0)
 			(hide yes)
 			(show_name no)
@@ -9260,7 +9304,7 @@
 				)
 			)
 		)
-		(property "Manufacturer_Part_Number" "CRGCQ0603F100R"
+		(property "Manufacturer_Part_Number" "RT0603BRD07127KL "
 			(at 44.45 58.42 0)
 			(hide yes)
 			(show_name no)
@@ -9271,7 +9315,7 @@
 				)
 			)
 		)
-		(property "Mouser Part Number" "279-CRGCQ0603F100R"
+		(property "Mouser Part Number" ""
 			(at 44.45 58.42 0)
 			(hide yes)
 			(show_name no)
@@ -9282,7 +9326,7 @@
 				)
 			)
 		)
-		(property "Digi-Key Part Number" ""
+		(property "Digi-Key Part Number" "YAG4470CT-ND"
 			(at 44.45 58.42 90)
 			(hide yes)
 			(show_name no)
@@ -9441,7 +9485,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.mouser.com/catalog/specsheets/Taiyo%20Yuden_1102023_MC_mlcc_all_e.pdf"
+		(property "Datasheet" "https://mm.digikey.com/Volume0/opasdata/d220001/medias/docus/8942/490_Chip_Multilayer_CAT2021_MLCC.pdf"
 			(at 126.365 88.265 0)
 			(hide yes)
 			(show_name no)
@@ -9474,7 +9518,7 @@
 				)
 			)
 		)
-		(property "Manufacturer_Part_Number" "MCAST168SB5104KTNA01"
+		(property "Manufacturer_Part_Number" "GRM32ER71H475KA88L "
 			(at 126.365 88.265 0)
 			(hide yes)
 			(show_name no)
@@ -9485,7 +9529,7 @@
 				)
 			)
 		)
-		(property "Mouser Part Number" "963-MCAST168SB5104KT"
+		(property "Mouser Part Number" ""
 			(at 126.365 88.265 0)
 			(hide yes)
 			(show_name no)
@@ -9496,7 +9540,7 @@
 				)
 			)
 		)
-		(property "Digi-Key Part Number" ""
+		(property "Digi-Key Part Number" "490-1864-1-ND"
 			(at 126.365 88.265 0)
 			(hide yes)
 			(show_name no)
@@ -9730,7 +9774,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.te.com/commerce/DocumentDelivery/DDEController?Action=srchrtrv&DocNm=1773204-3&DocType=Data%20Sheet&DocLang=English&PartCntxt=1-2176339-3&DocFormat=pdf"
+		(property "Datasheet" "https://yageogroup.com/content/datasheet/asset/file/PYU-RT_1-TO-0-01_ROHS_L"
 			(at 44.45 33.02 0)
 			(hide yes)
 			(show_name no)
@@ -9752,7 +9796,7 @@
 				)
 			)
 		)
-		(property "Manufacturer_Part_Number" "CRGCQ0603F100R"
+		(property "Manufacturer_Part_Number" "RT0603BRD07127KL "
 			(at 44.45 33.02 0)
 			(hide yes)
 			(show_name no)
@@ -9763,7 +9807,7 @@
 				)
 			)
 		)
-		(property "Mouser Part Number" "279-CRGCQ0603F100R"
+		(property "Mouser Part Number" ""
 			(at 44.45 33.02 0)
 			(hide yes)
 			(show_name no)
@@ -9774,7 +9818,7 @@
 				)
 			)
 		)
-		(property "Digi-Key Part Number" ""
+		(property "Digi-Key Part Number" "YAG4470CT-ND"
 			(at 44.45 33.02 90)
 			(hide yes)
 			(show_name no)
@@ -10011,7 +10055,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://yageogroup.com/content/datasheet/asset/file/PYU-RC_GROUP_51_ROHS_L"
 			(at 165.1 86.36 0)
 			(hide yes)
 			(show_name no)
@@ -10121,6 +10165,28 @@
 				)
 			)
 		)
+		(property "Digi-Key Part Number" "311-16.0KHRCT-ND"
+			(at 165.1 86.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Part_Number" "RC0603FR-0716KL"
+			(at 165.1 86.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "f45aabaf-f75d-4469-a049-019b5e72f090")
 		)
@@ -10182,7 +10248,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.te.com/commerce/DocumentDelivery/DDEController?Action=srchrtrv&DocNm=1773204-3&DocType=Data%20Sheet&DocLang=English&PartCntxt=1-2176339-3&DocFormat=pdf"
+		(property "Datasheet" "https://yageogroup.com/content/datasheet/asset/file/PYU-RC_GROUP_51_ROHS_L"
 			(at 85.725 93.98 0)
 			(hide yes)
 			(show_name no)
@@ -10204,7 +10270,7 @@
 				)
 			)
 		)
-		(property "Manufacturer_Part_Number" "CRGCQ0603F100R"
+		(property "Manufacturer_Part_Number" "RC0603FR-071ML "
 			(at 85.725 93.98 0)
 			(hide yes)
 			(show_name no)
@@ -10215,7 +10281,7 @@
 				)
 			)
 		)
-		(property "Mouser Part Number" "279-CRGCQ0603F100R"
+		(property "Mouser Part Number" ""
 			(at 85.725 93.98 0)
 			(hide yes)
 			(show_name no)
@@ -10226,7 +10292,7 @@
 				)
 			)
 		)
-		(property "Digi-Key Part Number" ""
+		(property "Digi-Key Part Number" "311-1.00MHRCT-ND"
 			(at 85.725 93.98 90)
 			(hide yes)
 			(show_name no)
@@ -10540,7 +10606,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.te.com/commerce/DocumentDelivery/DDEController?Action=srchrtrv&DocNm=1773204-3&DocType=Data%20Sheet&DocLang=English&PartCntxt=1-2176339-3&DocFormat=pdf"
+		(property "Datasheet" "https://www.te.com/commerce/DocumentDelivery/DDEController?Action=srchrtrv&DocNm=1773204-3&DocType=Data%20Sheet&DocLang=English&DocFormat=pdf&PartCntxt=4-2176338-3"
 			(at 219.71 106.045 0)
 			(hide yes)
 			(show_name no)
@@ -10573,7 +10639,7 @@
 				)
 			)
 		)
-		(property "Mouser Part Number" "279-CRGCQ0603F100R"
+		(property "Mouser Part Number" ""
 			(at 219.71 106.045 0)
 			(hide yes)
 			(show_name no)
@@ -10584,7 +10650,7 @@
 				)
 			)
 		)
-		(property "Digi-Key Part Number" ""
+		(property "Digi-Key Part Number" "A129676CT-ND"
 			(at 219.71 106.045 90)
 			(hide yes)
 			(show_name no)
@@ -10743,7 +10809,7 @@
 				(justify left top)
 			)
 		)
-		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/ina823.pdf?ts=1639455244308&ref_url=https%253A%252F%252Fwww.ti.com%252Fproduct%252FINA823%253FkeyMatch%253DINA823DGKR%2526tisearch%253Dsearch-everything%2526usecase%253DOPN"
+		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/ina823.pdf?ts=1795933627640&ref_url=https%253A%252F%252Fwww.mouser.com%252F"
 			(at 112.395 285.09 0)
 			(hide yes)
 			(show_name no)
@@ -11070,7 +11136,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.mouser.com/catalog/specsheets/KOA_Speer_RN73R__8_20_24.pdf"
+		(property "Datasheet" "https://www.koaspeer.com/pdfs/RN73R.pdf"
 			(at 50.8 155.575 0)
 			(hide yes)
 			(show_name no)
@@ -11103,7 +11169,7 @@
 				)
 			)
 		)
-		(property "Mouser Part Number" "660-RN73R1JTD1003B25"
+		(property "Mouser Part Number" ""
 			(at 50.8 155.575 0)
 			(hide yes)
 			(show_name no)
@@ -11114,7 +11180,7 @@
 				)
 			)
 		)
-		(property "Digi-Key Part Number" ""
+		(property "Digi-Key Part Number" "2019-RN73R1JTTD1003B25CT-ND"
 			(at 50.8 155.575 90)
 			(hide yes)
 			(show_name no)
@@ -11385,7 +11451,7 @@
 				)
 			)
 		)
-		(property "Mouser Part Number" "250-71240KEXBLT010B3"
+		(property "Mouser Part Number" ""
 			(at 142.24 33.02 0)
 			(hide yes)
 			(show_name no)
@@ -11396,7 +11462,7 @@
 				)
 			)
 		)
-		(property "Digi-Key Part Number" ""
+		(property "Digi-Key Part Number" "620-2048-1-ND"
 			(at 142.24 33.02 0)
 			(hide yes)
 			(show_name no)
@@ -11646,7 +11712,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.mouser.com/datasheet/3/508/1/UPY_GPHC_X7R_6_3V_TO_250V.pdf"
+		(property "Datasheet" "https://yageogroup.com/content/datasheet/asset/file/UPY-GPHC_X7R_6_3V-TO-250V"
 			(at 224.155 90.17 0)
 			(hide yes)
 			(show_name no)
@@ -11690,7 +11756,7 @@
 				)
 			)
 		)
-		(property "Mouser Part Number" "603-CC0603JR7R7BB102"
+		(property "Mouser Part Number" ""
 			(at 224.155 90.17 0)
 			(hide yes)
 			(show_name no)
@@ -11701,7 +11767,7 @@
 				)
 			)
 		)
-		(property "Digi-Key Part Number" ""
+		(property "Digi-Key Part Number" "13-CC0603JRX7R7BB102CT-ND"
 			(at 224.155 90.17 0)
 			(hide yes)
 			(show_name no)
@@ -11935,7 +12001,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.te.com/commerce/DocumentDelivery/DDEController?Action=srchrtrv&DocNm=1773204-3&DocType=Data%20Sheet&DocLang=English&PartCntxt=1-2176339-3&DocFormat=pdf"
+		(property "Datasheet" "https://yageogroup.com/content/datasheet/asset/file/PYU-RT_1-TO-0-01_ROHS_L"
 			(at 44.45 52.07 0)
 			(hide yes)
 			(show_name no)
@@ -11957,7 +12023,7 @@
 				)
 			)
 		)
-		(property "Manufacturer_Part_Number" "CRGCQ0603F100R"
+		(property "Manufacturer_Part_Number" "RT0603BRE0718K7L "
 			(at 44.45 52.07 0)
 			(hide yes)
 			(show_name no)
@@ -11968,7 +12034,7 @@
 				)
 			)
 		)
-		(property "Mouser Part Number" "279-CRGCQ0603F100R"
+		(property "Mouser Part Number" ""
 			(at 44.45 52.07 0)
 			(hide yes)
 			(show_name no)
@@ -11979,7 +12045,7 @@
 				)
 			)
 		)
-		(property "Digi-Key Part Number" ""
+		(property "Digi-Key Part Number" "YAG4640CT-ND"
 			(at 44.45 52.07 90)
 			(hide yes)
 			(show_name no)
@@ -12137,7 +12203,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://4donline.ihs.com/images/VipMasterIC/IC/KOAS/KOAS-S-A0003063666/KOAS-S-A0003063666-1.pdf?hkey=CECEF36DEECDED6468708AAF2E19C0C6"
+		(property "Datasheet" "https://www.vishay.com/docs/28548/vjw1bcbascomseries.pdf"
 			(at 170.18 139.065 0)
 			(hide yes)
 			(show_name no)
@@ -12170,7 +12236,7 @@
 				)
 			)
 		)
-		(property "Manufacturer_Part_Number" "NPO0603HTTD100J "
+		(property "Manufacturer_Part_Number" "VJ0603A100JXACW1BC "
 			(at 170.18 139.065 0)
 			(hide yes)
 			(show_name no)
@@ -12181,7 +12247,7 @@
 				)
 			)
 		)
-		(property "Mouser Part Number" "660-NPO0603HTTD100J "
+		(property "Mouser Part Number" ""
 			(at 170.18 139.065 0)
 			(hide yes)
 			(show_name no)
@@ -12192,7 +12258,7 @@
 				)
 			)
 		)
-		(property "Digi-Key Part Number" ""
+		(property "Digi-Key Part Number" "VJ0603A100JXACW1BC "
 			(at 170.18 139.065 0)
 			(hide yes)
 			(show_name no)
@@ -12312,7 +12378,7 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
@@ -12668,7 +12734,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.mouser.com/datasheet/3/508/1/UPY_GPHC_X7R_6_3V_TO_250V.pdf"
+		(property "Datasheet" "https://yageogroup.com/content/datasheet/asset/file/UPY-GPHC_X7R_6_3V-TO-250V"
 			(at 54.61 98.425 0)
 			(hide yes)
 			(show_name no)
@@ -12712,7 +12778,7 @@
 				)
 			)
 		)
-		(property "Mouser Part Number" "603-CC0603JR7R7BB102"
+		(property "Mouser Part Number" ""
 			(at 54.61 98.425 0)
 			(hide yes)
 			(show_name no)
@@ -12723,7 +12789,7 @@
 				)
 			)
 		)
-		(property "Digi-Key Part Number" ""
+		(property "Digi-Key Part Number" "13-CC0603JRX7R7BB102CT-ND"
 			(at 54.61 98.425 0)
 			(hide yes)
 			(show_name no)
@@ -12937,7 +13003,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "ACS711xEXLT-31AB"
+		(property "Value" "ACS711KEXLT-31AB-T"
 			(at 42.545 85.09 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12960,7 +13026,7 @@
 				(justify left)
 			)
 		)
-		(property "Datasheet" "http://www.allegromicro.com/~/Media/Files/Datasheets/ACS711-Datasheet.ashx"
+		(property "Datasheet" "https://www.allegromicro.com/~/media/Files/Datasheets/ACS711-Datasheet.ashx"
 			(at 42.545 97.155 0)
 			(hide yes)
 			(show_name no)
@@ -13060,6 +13126,39 @@
 			)
 		)
 		(property "Sim.Pins" ""
+			(at 42.545 97.155 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mouser Part Number" ""
+			(at 42.545 97.155 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Part_Number" "ACS711KEXLT-31AB-T "
+			(at 42.545 97.155 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Digi-Key Part Number" "620-1482-1-ND"
 			(at 42.545 97.155 0)
 			(hide yes)
 			(show_name no)
@@ -13219,7 +13318,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.mouser.com/datasheet/3/508/1/UPY_GP_NP0_16V_TO_250V.pdf"
+		(property "Datasheet" "https://yageogroup.com/download/specsheet/CC0603JPNPO9BN101"
 			(at 60.96 44.45 0)
 			(hide yes)
 			(show_name no)
@@ -13307,7 +13406,7 @@
 				)
 			)
 		)
-		(property "Mouser Part Number" "603-CC603JPNPO9BN101 "
+		(property "Mouser Part Number" ""
 			(at 60.96 44.45 0)
 			(hide yes)
 			(show_name no)
@@ -13341,6 +13440,17 @@
 			)
 		)
 		(property "Sim.Pins" ""
+			(at 60.96 44.45 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Digi-Key Part Number" "13-CC0603JPNPO9BN101CT-ND"
 			(at 60.96 44.45 0)
 			(hide yes)
 			(show_name no)
@@ -13411,7 +13521,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.mouser.com/catalog/specsheets/Taiyo%20Yuden_1102023_MC_mlcc_all_e.pdf"
+		(property "Datasheet" "https://mm.digikey.com/Volume0/opasdata/d220001/medias/docus/8942/490_Chip_Multilayer_CAT2021_MLCC.pdf"
 			(at 92.71 31.75 0)
 			(hide yes)
 			(show_name no)
@@ -13444,7 +13554,7 @@
 				)
 			)
 		)
-		(property "Manufacturer_Part_Number" "MCAST168SB5104KTNA01"
+		(property "Manufacturer_Part_Number" "GRM32ER71H475KA88L"
 			(at 92.71 31.75 0)
 			(hide yes)
 			(show_name no)
@@ -13455,7 +13565,7 @@
 				)
 			)
 		)
-		(property "Mouser Part Number" "963-MCAST168SB5104KT"
+		(property "Mouser Part Number" ""
 			(at 92.71 31.75 0)
 			(hide yes)
 			(show_name no)
@@ -13466,7 +13576,7 @@
 				)
 			)
 		)
-		(property "Digi-Key Part Number" ""
+		(property "Digi-Key Part Number" "490-1864-1-ND"
 			(at 92.71 31.75 0)
 			(hide yes)
 			(show_name no)
@@ -13622,7 +13732,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.te.com/commerce/DocumentDelivery/DDEController?Action=srchrtrv&DocNm=1773204-3&DocType=Data%20Sheet&DocLang=English&PartCntxt=1-2176339-3&DocFormat=pdf"
+		(property "Datasheet" "https://yageogroup.com/content/datasheet/asset/file/PYU-RT_1-TO-0-01_ROHS_L"
 			(at 44.45 39.37 0)
 			(hide yes)
 			(show_name no)
@@ -13644,7 +13754,7 @@
 				)
 			)
 		)
-		(property "Manufacturer_Part_Number" "CRGCQ0603F100R"
+		(property "Manufacturer_Part_Number" "RT0603BRD0716K5L "
 			(at 44.45 39.37 0)
 			(hide yes)
 			(show_name no)
@@ -13655,7 +13765,7 @@
 				)
 			)
 		)
-		(property "Mouser Part Number" "279-CRGCQ0603F100R"
+		(property "Mouser Part Number" ""
 			(at 44.45 39.37 0)
 			(hide yes)
 			(show_name no)
@@ -13666,7 +13776,7 @@
 				)
 			)
 		)
-		(property "Digi-Key Part Number" ""
+		(property "Digi-Key Part Number" "YAG1544CT-ND"
 			(at 44.45 39.37 90)
 			(hide yes)
 			(show_name no)
@@ -13824,7 +13934,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.mouser.com/datasheet/3/826/1/n_catalog_partition08_en.pdf"
+		(property "Datasheet" "https://www.susumu.co.jp/common/pdf/n_catalog_partition08_en.pdf"
 			(at 185.42 29.21 0)
 			(hide yes)
 			(show_name no)
@@ -13857,7 +13967,7 @@
 				)
 			)
 		)
-		(property "Mouser Part Number" "754-RL1220S-R50-F "
+		(property "Mouser Part Number" ""
 			(at 185.42 29.21 0)
 			(hide yes)
 			(show_name no)
@@ -13868,7 +13978,7 @@
 				)
 			)
 		)
-		(property "Digi-Key Part Number" ""
+		(property "Digi-Key Part Number" "RL12S.50FCT-ND"
 			(at 185.42 29.21 0)
 			(hide yes)
 			(show_name no)
@@ -14025,7 +14135,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://abracon.com/Resonators/ABM3.pdf"
+		(property "Datasheet" ""
 			(at 166.37 130.175 0)
 			(hide yes)
 			(show_name no)
@@ -14214,7 +14324,7 @@
 				)
 			)
 		)
-		(property "Digi-Key Part Number" ""
+		(property "Digi-Key Part Number" "732-11536-ND"
 			(at 190.5 25.4 90)
 			(hide yes)
 			(show_name no)
@@ -14236,7 +14346,7 @@
 				)
 			)
 		)
-		(property "Mouser Part Number" "710-74436413300"
+		(property "Mouser Part Number" ""
 			(at 190.5 25.4 90)
 			(hide yes)
 			(show_name no)
@@ -14394,7 +14504,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://4donline.ihs.com/images/VipMasterIC/IC/KOAS/KOAS-S-A0003063666/KOAS-S-A0003063666-1.pdf?hkey=CECEF36DEECDED6468708AAF2E19C0C6"
+		(property "Datasheet" "https://www.vishay.com/docs/28548/vjw1bcbascomseries.pdf"
 			(at 162.56 139.065 0)
 			(hide yes)
 			(show_name no)
@@ -14427,7 +14537,7 @@
 				)
 			)
 		)
-		(property "Manufacturer_Part_Number" "NPO0603HTTD100J"
+		(property "Manufacturer_Part_Number" "VJ0603A100JXACW1BC "
 			(at 162.56 139.065 0)
 			(hide yes)
 			(show_name no)
@@ -14438,7 +14548,7 @@
 				)
 			)
 		)
-		(property "Mouser Part Number" "660-NPO0603HTTD100J "
+		(property "Mouser Part Number" ""
 			(at 162.56 139.065 0)
 			(hide yes)
 			(show_name no)
@@ -14449,7 +14559,7 @@
 				)
 			)
 		)
-		(property "Digi-Key Part Number" ""
+		(property "Digi-Key Part Number" "VJ0603A100JXACW1BC "
 			(at 162.56 139.065 0)
 			(hide yes)
 			(show_name no)
@@ -14569,7 +14679,7 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
@@ -14782,7 +14892,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.mouser.com/datasheet/3/508/1/KEM_A4148_A7D0.pdf"
+		(property "Datasheet" "https://www.chemi-con.co.jp/products/relatedfiles/capacitor/catalog/GXFLL-e.PDF"
 			(at 185.42 38.1 0)
 			(hide yes)
 			(show_name no)
@@ -14815,7 +14925,7 @@
 				)
 			)
 		)
-		(property "Manufacturer_Part_Number" "A7D0MW128M1EAAS011"
+		(property "Manufacturer_Part_Number" "EGXF350ELL122MJ30S"
 			(at 185.42 38.1 0)
 			(hide yes)
 			(show_name no)
@@ -14826,7 +14936,7 @@
 				)
 			)
 		)
-		(property "Mouser Part Number" "80-A7D0MW128M1EAAS11 "
+		(property "Mouser Part Number" ""
 			(at 185.42 38.1 0)
 			(hide yes)
 			(show_name no)
@@ -14995,7 +15105,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.mouser.com/datasheet/3/826/1/n_catalog_partition08_en.pdf"
+		(property "Datasheet" "https://www.susumu.co.jp/common/pdf/n_catalog_partition08_en.pdf"
 			(at 195.58 29.21 0)
 			(hide yes)
 			(show_name no)
@@ -15028,7 +15138,7 @@
 				)
 			)
 		)
-		(property "Mouser Part Number" "754-RL1220S-R50-F "
+		(property "Mouser Part Number" ""
 			(at 195.58 29.21 0)
 			(hide yes)
 			(show_name no)
@@ -15039,7 +15149,7 @@
 				)
 			)
 		)
-		(property "Digi-Key Part Number" ""
+		(property "Digi-Key Part Number" "RL12S.50FCT-ND"
 			(at 195.58 29.21 0)
 			(hide yes)
 			(show_name no)
@@ -15352,7 +15462,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.mouser.com/datasheet/3/508/1/KEM_A4148_A7D0.pdf"
+		(property "Datasheet" "https://www.chemi-con.co.jp/products/relatedfiles/capacitor/catalog/GXFLL-e.PDF"
 			(at 195.58 38.1 0)
 			(hide yes)
 			(show_name no)
@@ -15385,7 +15495,7 @@
 				)
 			)
 		)
-		(property "Manufacturer_Part_Number" "A7D0MW128M1EAAS011"
+		(property "Manufacturer_Part_Number" "EGXF350ELL122MJ30S"
 			(at 195.58 38.1 0)
 			(hide yes)
 			(show_name no)
@@ -15396,7 +15506,7 @@
 				)
 			)
 		)
-		(property "Mouser Part Number" "80-A7D0MW128M1EAAS11 "
+		(property "Mouser Part Number" ""
 			(at 195.58 38.1 0)
 			(hide yes)
 			(show_name no)
@@ -15643,7 +15753,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.mouser.com/datasheet/3/508/1/UPY_GPHC_X7R_6_3V_TO_250V.pdf"
+		(property "Datasheet" "https://yageogroup.com/content/datasheet/asset/file/UPY-GPHC_X7R_6_3V-TO-250V"
 			(at 154.94 43.18 0)
 			(hide yes)
 			(show_name no)
@@ -15687,7 +15797,7 @@
 				)
 			)
 		)
-		(property "Mouser Part Number" "603-CC0603JR7R7BB102"
+		(property "Mouser Part Number" ""
 			(at 154.94 43.18 0)
 			(hide yes)
 			(show_name no)
@@ -15698,7 +15808,7 @@
 				)
 			)
 		)
-		(property "Digi-Key Part Number" ""
+		(property "Digi-Key Part Number" "13-CC0603JRX7R7BB102CT-ND"
 			(at 154.94 43.18 0)
 			(hide yes)
 			(show_name no)

@@ -2425,7 +2425,7 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
@@ -2612,7 +2612,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "19.1k"
+		(property "Value" "191k"
 			(at 58.42 85.0899 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2634,7 +2634,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://yageogroup.com/content/datasheet/asset/file/PYU-RT_1-TO-0-01_ROHS_L"
 			(at 55.88 83.82 0)
 			(hide yes)
 			(show_name no)
@@ -2744,6 +2744,28 @@
 				)
 			)
 		)
+		(property "Manufacturer_Part_Number" "RT0603BRD07191KL "
+			(at 55.88 83.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Digi-Key Part Number" "YAG1553CT-ND"
+			(at 55.88 83.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "d3196b16-3a26-4486-b689-02d6cb4ca91e")
 		)
@@ -2765,7 +2787,7 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
@@ -2974,7 +2996,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://yageogroup.com/content/datasheet/asset/file/PYU-RT_1-TO-0-01_ROHS_L"
 			(at 65.405 73.025 0)
 			(hide yes)
 			(show_name no)
@@ -3074,6 +3096,28 @@
 			)
 		)
 		(property "Sim.Pins" ""
+			(at 65.405 73.025 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Part_Number" "RT0603BRD0716K5L "
+			(at 65.405 73.025 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Digi-Key Part Number" "YAG1544CT-ND"
 			(at 65.405 73.025 0)
 			(hide yes)
 			(show_name no)
@@ -3299,7 +3343,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://weblib.samsungsem.com/mlcc/mlcc-ec-data-sheet.do?partNumber=CL10A475KO8NNN"
+		(property "Datasheet" "https://product.tdk.com/system/files/dam/doc/product/capacitor/ceramic/mlcc/catalog/mlcc_commercial_general_en.pdf"
 			(at 105.41 100.965 0)
 			(hide yes)
 			(show_name no)
@@ -3332,7 +3376,7 @@
 				)
 			)
 		)
-		(property "Manufacturer_Part_Number" "CL10A475KO8NNNC"
+		(property "Manufacturer_Part_Number" "C2012X7R1V475K125AC"
 			(at 105.41 100.965 0)
 			(hide yes)
 			(show_name no)
@@ -3343,7 +3387,7 @@
 				)
 			)
 		)
-		(property "Mouser Part Number" "187-CL10A475KO8NNNC"
+		(property "Mouser Part Number" ""
 			(at 105.41 100.965 0)
 			(hide yes)
 			(show_name no)
@@ -3354,7 +3398,7 @@
 				)
 			)
 		)
-		(property "Digi-Key Part Number" ""
+		(property "Digi-Key Part Number" "445-7555-1-ND"
 			(at 105.41 100.965 0)
 			(hide yes)
 			(show_name no)
@@ -3474,7 +3518,7 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
@@ -3661,7 +3705,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "LM4041LP-ADJ"
+		(property "Value" "296-LM4041DEM3X-ADJ/NOPBTR-ND"
 			(at 68.58 90.8049 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3684,7 +3728,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "http://www.ti.com/lit/ds/symlink/lm4041-n.pdf"
+		(property "Datasheet" "https://www.ti.com/general/docs/suppproductinfo.tsp?distId=10&gotoUrl=https%3A%2F%2Fwww.ti.com%2Flit%2Fgpn%2Flm4041-n"
 			(at 61.595 86.995 0)
 			(hide yes)
 			(show_name no)
@@ -3795,6 +3839,28 @@
 				)
 			)
 		)
+		(property "Manufacturer_Part_Number" "296-LM4041DEM3X-ADJ/NOPBTR-ND "
+			(at 65.405 89.535 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Digi-Key Part Number" "296-LM4041DEM3X-ADJ/NOPBCT-ND"
+			(at 65.405 89.535 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "e5a5a5df-edd0-41f3-b37c-8830ee58ea49")
 		)
@@ -3857,7 +3923,7 @@
 				(justify left top)
 			)
 		)
-		(property "Datasheet" "https://www.mouser.com/catalog/specsheets/XPPOWER_05_13_2025_SCT.pdf"
+		(property "Datasheet" "https://www.xppower.com/storage/portals/0/pdfs/SF_SCT01F.pdf"
 			(at 147.955 323.19 0)
 			(hide yes)
 			(show_name no)
@@ -3892,7 +3958,7 @@
 				(justify left top)
 			)
 		)
-		(property "Mouser Part Number" "209-SCT01F24S05 "
+		(property "Mouser Part Number" ""
 			(at 147.955 623.19 0)
 			(hide yes)
 			(show_name no)
@@ -4018,6 +4084,17 @@
 			)
 		)
 		(property "Sim.Pins" ""
+			(at 139.065 129.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Digi-Key Part Number" "1470-SCT01F24S05-ND"
 			(at 139.065 129.54 0)
 			(hide yes)
 			(show_name no)
@@ -4379,8 +4456,8 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "9cf38263-aa1a-4fc0-a4c3-6efcda982c2f")
-		(property "Reference" "PSU_{24V}1"
-			(at 117.475 89.535 0)
+		(property "Reference" "PSU_{12V}1"
+			(at 117.475 90.17 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4390,7 +4467,7 @@
 			)
 		)
 		(property "Value" "490-P7812B-1000"
-			(at 117.475 92.075 0)
+			(at 117.475 92.71 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4411,7 +4488,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.tracopower.com/products/tsr0.5.pdf"
+		(property "Datasheet" "https://www.belfuse.com/media/datasheets/products/power-supplies/P78B-1000.pdf"
 			(at 117.475 103.505 0)
 			(hide yes)
 			(show_name no)
@@ -4610,7 +4687,7 @@
 			)
 			(project "Supercap"
 				(path "/98ee8313-37ab-4329-91ab-b5710476f82f/47f13d7b-df0e-4361-81b8-c133778882c5"
-					(reference "PSU_{24V}1")
+					(reference "PSU_{12V}1")
 					(unit 1)
 				)
 			)
@@ -4660,7 +4737,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://weblib.samsungsem.com/mlcc/mlcc-ec-data-sheet.do?partNumber=CL10A475KO8NNN"
+		(property "Datasheet" "https://product.tdk.com/system/files/dam/doc/product/capacitor/ceramic/mlcc/catalog/mlcc_commercial_general_en.pdf"
 			(at 120.65 132.08 0)
 			(hide yes)
 			(show_name no)
@@ -4693,7 +4770,7 @@
 				)
 			)
 		)
-		(property "Manufacturer_Part_Number" "CL10A475KO8NNNC"
+		(property "Manufacturer_Part_Number" "C2012X7R1V475K125AC"
 			(at 120.65 132.08 0)
 			(hide yes)
 			(show_name no)
@@ -4704,7 +4781,7 @@
 				)
 			)
 		)
-		(property "Mouser Part Number" "187-CL10A475KO8NNNC"
+		(property "Mouser Part Number" ""
 			(at 120.65 132.08 0)
 			(hide yes)
 			(show_name no)
@@ -4715,7 +4792,7 @@
 				)
 			)
 		)
-		(property "Digi-Key Part Number" ""
+		(property "Digi-Key Part Number" "445-7555-1-ND"
 			(at 120.65 132.08 0)
 			(hide yes)
 			(show_name no)
@@ -4835,7 +4912,7 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
@@ -5029,7 +5106,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://weblib.samsungsem.com/mlcc/mlcc-ec-data-sheet.do?partNumber=CL10A475KO8NNN"
+		(property "Datasheet" "https://product.tdk.com/system/files/dam/doc/product/capacitor/ceramic/mlcc/catalog/mlcc_commercial_general_en.pdf"
 			(at 107.95 72.39 0)
 			(hide yes)
 			(show_name no)
@@ -5062,7 +5139,7 @@
 				)
 			)
 		)
-		(property "Manufacturer_Part_Number" "CL10A475KO8NNNC"
+		(property "Manufacturer_Part_Number" "C2012X7R1V475K125AC"
 			(at 107.95 72.39 0)
 			(hide yes)
 			(show_name no)
@@ -5073,7 +5150,7 @@
 				)
 			)
 		)
-		(property "Mouser Part Number" "187-CL10A475KO8NNNC"
+		(property "Mouser Part Number" ""
 			(at 107.95 72.39 0)
 			(hide yes)
 			(show_name no)
@@ -5084,7 +5161,7 @@
 				)
 			)
 		)
-		(property "Digi-Key Part Number" ""
+		(property "Digi-Key Part Number" "445-7555-1-ND"
 			(at 107.95 72.39 0)
 			(hide yes)
 			(show_name no)
@@ -5321,7 +5398,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://yageogroup.com/content/datasheet/asset/file/PYU-RT_1-TO-0-01_ROHS_L"
 			(at 55.88 95.885 0)
 			(hide yes)
 			(show_name no)
@@ -5421,6 +5498,28 @@
 			)
 		)
 		(property "Sim.Pins" ""
+			(at 55.88 95.885 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Part_Number" "RT0603BRD07127KL "
+			(at 55.88 95.885 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Digi-Key Part Number" "YAG4470CT-ND"
 			(at 55.88 95.885 0)
 			(hide yes)
 			(show_name no)
@@ -5568,7 +5667,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.tracopower.com/products/tsr0.5.pdf"
+		(property "Datasheet" "https://www.tracopower.com/sites/default/files/products/datasheets/tsr0_5_datasheet.pdf"
 			(at 119.38 74.93 0)
 			(hide yes)
 			(show_name no)
@@ -5602,7 +5701,7 @@
 				(justify left top)
 			)
 		)
-		(property "Mouser Part Number" "TSR 0.5-2433 "
+		(property "Mouser Part Number" ""
 			(at 140.97 566.04 0)
 			(hide yes)
 			(show_name no)
@@ -5650,7 +5749,7 @@
 				(justify left top)
 			)
 		)
-		(property "Digi-Key Part Number" ""
+		(property "Digi-Key Part Number" "1951-2707-ND"
 			(at 119.38 71.12 0)
 			(hide yes)
 			(show_name no)
