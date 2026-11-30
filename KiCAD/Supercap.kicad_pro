@@ -78,10 +78,6 @@
       ],
       "drc_exclusions": [
         [
-          "clearance|105543651|89229073|9b6134ca-7c23-4a11-ac7a-2aa37292c3ac|b24b373c-874e-4188-9669-e31e01b84cdc",
-          ""
-        ],
-        [
           "silk_edge_clearance|158750000|104563422|55f04b4c-fcdf-473c-9be3-1d3d01d584a9|571e2d06-feb0-469e-b20e-393cd33a7a91",
           "hanging port"
         ],
@@ -897,7 +893,7 @@
         "uuid": "98ee8313-37ab-4329-91ab-b5710476f82f"
       }
     ],
-    "used_designators": "Y1,C_{d}2,R1-2,IC1-6,C_{smooth}3,C_{smooth}8-9,C_{smooth}11-12,C_{byp}2-3,C_{RC}2,V_{12}2-3,C_{D4}1,J1,J5,C_{BYP}2,C_{filter}1,C_{filter}3,C_{D3}1,C1,U1,U4-5,C_{l}2,R_{PU}2,R_{PU}4-7,#PWR4-15,#PWR18,#PWR20,#PWR36-58,PS1,H1-4,R_{ref}2-3,L_{bulk}2,V_{3.3}2,TP1,C_{FB}2-3,R_{RC}2-4,J_{SPI}1,J_{flash}2,R_{IA}1-2,J_{UART}2,V_{GND}2,R_{filter}4,SW1",
+    "used_designators": "Y1,C_{d}2,R1-2,IC1-6,C_{smooth}3,C_{smooth}8-9,C_{smooth}11-12,C_{byp}2-3,C_{RC}2,V_{12}2-3,C_{D4}1,J1,J5,C_{BYP}2,C_{filter}1,C_{filter}3,C_{D3}1,C1,U1,U4-5,C_{l}2,R_{PU}2,R_{PU}4-7,#PWR4-15,#PWR18,#PWR20,#PWR36-58,PS1,H1-4,R_{ref}2-3,L_{bulk}2,V_{3.3}2,TP1,C_{FB}2-3,R_{RC}2-4,J_{SPI}1,J_{flash}2,R_{IA}1-2,J_{UART}2,V_{GND}2,R_{filter}4,SW1,C_{sc}1",
     "variants": []
   },
   "sheets": [
