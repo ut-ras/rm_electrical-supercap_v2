@@ -94,20 +94,12 @@
           ""
         ],
         [
-          "silk_edge_clearance|158750000|104563422|55f04b4c-fcdf-473c-9be3-1d3d01d584a9|571e2d06-feb0-469e-b20e-393cd33a7a91",
-          "hanging port"
+          "copper_sliver|109051486|58285998|00000000-0000-0000-0000-000000000000|In2.Cu",
+          ""
         ],
         [
-          "silk_edge_clearance|158750000|109393422|55f04b4c-fcdf-473c-9be3-1d3d01d584a9|7a471ca9-77eb-4511-be68-6b6e773beb5f",
-          "hanging port"
-        ],
-        [
-          "silk_edge_clearance|158750000|118453422|55f04b4c-fcdf-473c-9be3-1d3d01d584a9|663ca166-420a-493d-8691-98d146ed68d2",
-          "hanging port"
-        ],
-        [
-          "silk_edge_clearance|158750000|94443422|55f04b4c-fcdf-473c-9be3-1d3d01d584a9|6c8aadb6-04ba-4554-867b-94bfd1dafdbc",
-          "hanging port"
+          "lib_footprint_mismatch|98044000|111000000|63947688-96f8-4661-ad31-ed27f2374f87|00000000-0000-0000-0000-000000000000",
+          ""
         ],
         [
           "silk_edge_clearance|85475000|57098922|4e6afdf6-66e3-404d-afef-242c5d46af14|7f35ae1e-566c-45f0-afcc-827d7651e07c",
@@ -118,12 +110,12 @@
           "inductor moment"
         ],
         [
-          "silk_edge_clearance|91440000|106393422|30d138ad-364c-4311-bf7f-a7e35c052a1d|3be3ebb0-da42-4c04-8acf-68f5fc5b88f9",
-          "hanging port"
+          "silk_edge_clearance|91440000|105940000|30d138ad-364c-4311-bf7f-a7e35c052a1d|3be3ebb0-da42-4c04-8acf-68f5fc5b88f9",
+          ""
         ],
         [
-          "silk_edge_clearance|91440000|116513422|30d138ad-364c-4311-bf7f-a7e35c052a1d|59c15b62-9efc-4343-9c56-528f4c3135bb",
-          "hanging port"
+          "silk_edge_clearance|91440000|116060000|30d138ad-364c-4311-bf7f-a7e35c052a1d|59c15b62-9efc-4343-9c56-528f4c3135bb",
+          ""
         ],
         [
           "silk_edge_clearance|91440000|90705422|30d138ad-364c-4311-bf7f-a7e35c052a1d|109085a4-826f-4fca-a9ee-6b223f62e8e0",
@@ -134,11 +126,19 @@
           "hanging port"
         ],
         [
+          "silk_over_copper|104651671|62976247|730b36d4-650e-41d9-8b90-1fc9846f318b|c6eb6f61-51bd-4175-9c85-5b2224fcbd05",
+          ""
+        ],
+        [
           "silk_over_copper|116637000|114560922|8cd0f0f9-23c5-4aa3-a47d-8a352f9a1f4e|3cab35ee-aeea-4756-8587-a96711eb7aba",
           ""
         ],
         [
           "silk_over_copper|118648107|95413422|4fd8a870-9fdd-4516-b536-2d3de4e6544f|877dd591-9cbf-4493-b5d4-98cb74ebfc7a",
+          ""
+        ],
+        [
+          "silk_over_copper|118656979|72254258|98b6a4af-7c38-4672-9094-788c228abf17|73eb915f-a3ef-4093-a164-53c6ee2f6744",
           ""
         ],
         [
@@ -909,7 +909,7 @@
         "uuid": "98ee8313-37ab-4329-91ab-b5710476f82f"
       }
     ],
-    "used_designators": "Y1,C_{d}2,R1-2,IC1-6,C_{smooth}3,C_{smooth}8-9,C_{smooth}11-12,C_{byp}2-3,C_{RC}2,V_{12}2-3,C_{D4}1,J1,J5,C_{BYP}2,C_{filter}1,C_{filter}3,C_{D3}1,C1,U1,U4-5,C_{l}2,R_{PU}2,R_{PU}4-7,#PWR4-15,#PWR18,#PWR20,#PWR36-58,PS1,H1-4,R_{ref}2-3,L_{bulk}2,V_{3.3}2,TP1,C_{FB}2-3,R_{RC}2-4,J_{SPI}1,J_{flash}2,R_{IA}1-2,J_{UART}2,V_{GND}2,R_{filter}4,SW1,C_{sc}1",
+    "used_designators": "Y1,C_{d}2,R1-2,IC1-6,C_{smooth}3,C_{smooth}8-9,C_{smooth}11-12,C_{byp}2-3,C_{RC}2,V_{12}2-3,C_{D4}1,J1,J5,C_{BYP}2,C_{filter}1,C_{filter}3,C_{D3}1,C1,U1,U4-5,C_{l}2,R_{PU}2,R_{PU}4-7,#PWR4-15,#PWR18,#PWR20,#PWR36-58,PS1,H1-5,R_{ref}2-3,L_{bulk}2,V_{3.3}2,TP1,C_{FB}2-3,R_{RC}2-4,J_{SPI}1,J_{flash}2,R_{IA}1-2,J_{UART}2,V_{GND}2,R_{filter}4,SW1,C_{sc}1",
     "variants": []
   },
   "sheets": [
