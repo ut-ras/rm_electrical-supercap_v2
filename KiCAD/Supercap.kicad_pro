@@ -78,23 +78,7 @@
       ],
       "drc_exclusions": [
         [
-          "clearance|105418651|91154073|9a55954a-0a79-4a19-9dce-1182b37b4d23|a6d3647c-d99c-45f0-82eb-e2f5e8f49391",
-          ""
-        ],
-        [
-          "clearance|105543651|89229073|9b6134ca-7c23-4a11-ac7a-2aa37292c3ac|b24b373c-874e-4188-9669-e31e01b84cdc",
-          ""
-        ],
-        [
           "clearance|130165000|83292422|201dab71-f737-442c-b150-66c025f515e5|ef4ef630-50ff-4f8b-8c45-2623322b020f",
-          ""
-        ],
-        [
-          "clearance|130165000|85342422|f0c4cb23-9fda-4e17-8e6c-662db84d3fb0|0b0bd51a-f79f-4661-b352-65cc4a2d038a",
-          ""
-        ],
-        [
-          "copper_sliver|109051486|58285998|00000000-0000-0000-0000-000000000000|In2.Cu",
           ""
         ],
         [
@@ -909,7 +893,7 @@
         "uuid": "98ee8313-37ab-4329-91ab-b5710476f82f"
       }
     ],
-    "used_designators": "Y1,C_{d}2,R1-2,IC1-6,C_{smooth}3,C_{smooth}8-9,C_{smooth}11-12,C_{byp}2-3,C_{RC}2,V_{12}2-3,C_{D4}1,J1,J5,C_{BYP}2,C_{filter}1,C_{filter}3,C_{D3}1,C1,U1,U4-5,C_{l}2,R_{PU}2,R_{PU}4-7,#PWR4-15,#PWR18,#PWR20,#PWR36-58,PS1,H1-5,R_{ref}2-3,L_{bulk}2,V_{3.3}2,TP1,C_{FB}2-3,R_{RC}2-4,J_{SPI}1,J_{flash}2,R_{IA}1-2,J_{UART}2,V_{GND}2,R_{filter}4,SW1,C_{sc}1",
+    "used_designators": "Y1,C_{d}2,R1-2,H1-5,C_{smooth}3,C_{smooth}8-9,C_{smooth}11-12,V_{12}2-3,IC1-6,J1,J5,C_{D4}1,C_{RC}2,C_{BYP}2,C_{filter}1,C_{filter}3,C1,C_{D3}1,C_{sc}1,C_{l}2,#PWR4-15,#PWR18,#PWR20,#PWR36-58,U1,U4-5,SW1,R_{PU}2,R_{PU}4-7,PS1,R_{ref}2-3,L_{bulk}2,C_{byp}2-3,V_{3.3}2,TP1,C_{FB}2-3,R_{RC}2-4,J_{SPI}1,J_{flash}2,R_{IA}1-2,J_{UART}2,V_{GND}2,R_{filter}4",
     "variants": []
   },
   "sheets": [
