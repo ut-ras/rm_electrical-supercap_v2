@@ -1,0 +1,16 @@
+Worst reference-temperature screen at current-limited commands:
+IQE020  board_1oz        296.4 C
+IQE020  ground_1oz       164.9 C
+IQE020  tabs_1oz         118.9 C
+IQE020  combined_1oz     110.0 C
+IQE020  ground_2oz       117.9 C
+IQE020  combined_2oz      96.5 C
+IQE013  board_1oz        254.2 C
+IQE013  ground_1oz       144.3 C
+IQE013  tabs_1oz         104.2 C
+IQE013  combined_1oz      97.7 C
+IQE013  ground_2oz       111.1 C
+IQE013  combined_2oz      91.1 C
+Selected equilibria: 96
+Passed all modeled limits: 92
+See results/screen.csv and results/equilibrium.csv
