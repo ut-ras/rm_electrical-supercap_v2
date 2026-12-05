@@ -1,0 +1,3 @@
+screen.csv: 1760 rows match; 0 numeric cells differ only within tolerance; maximum absolute difference 0.
+equilibrium.csv: 96 rows match; 0 numeric cells differ only within tolerance; maximum absolute difference 0.
+Fresh run compared with Lead Review results. Regression only; not physical validation.
