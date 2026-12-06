@@ -17088,12 +17088,12 @@
 		(descr "PG-WHTFN-9-4")
 		(tags "MOSFET (N-Channel)")
 		(property "Reference" "Q_{bottom}1"
-			(at -3.598889 -1.680041 90)
+			(at -5.033753 -1.591671 90)
 			(layer "B.SilkS")
 			(uuid "da71e35e-0fda-4d89-a10b-838ae9258428")
 			(effects
 				(font
-					(size 0.5 0.5)
+					(size 1 1)
 					(thickness 0.125)
 				)
 				(justify mirror)
@@ -29651,12 +29651,12 @@
 		(descr "Capacitor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "capacitor handsolder")
 		(property "Reference" "C_{smooth}6"
-			(at 2.209226 1.01976 90)
+			(at 3.025969 0.594401 90)
 			(layer "B.SilkS")
 			(uuid "26a4c007-f44f-4333-a6d9-5c40b959c52a")
 			(effects
 				(font
-					(size 0.5 0.5)
+					(size 1 1)
 					(thickness 0.125)
 				)
 				(justify mirror)
