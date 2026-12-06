@@ -17088,13 +17088,13 @@
 		(descr "PG-WHTFN-9-4")
 		(tags "MOSFET (N-Channel)")
 		(property "Reference" "Q_{bottom}1"
-			(at -6.023753 -2.501671 90)
+			(at -3.598889 -1.680041 90)
 			(layer "B.SilkS")
 			(uuid "da71e35e-0fda-4d89-a10b-838ae9258428")
 			(effects
 				(font
-					(size 1.27 1.27)
-					(thickness 0.254)
+					(size 0.5 0.5)
+					(thickness 0.125)
 				)
 				(justify mirror)
 			)
@@ -29651,13 +29651,13 @@
 		(descr "Capacitor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "capacitor handsolder")
 		(property "Reference" "C_{smooth}6"
-			(at 3.688886 0.442606 90)
+			(at 2.209226 1.01976 90)
 			(layer "B.SilkS")
-			(uuid "fd38de27-182d-4482-9c5f-0fced834fa39")
+			(uuid "26a4c007-f44f-4333-a6d9-5c40b959c52a")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.5 0.5)
+					(thickness 0.125)
 				)
 				(justify mirror)
 			)
@@ -29665,7 +29665,7 @@
 		(property "Value" "4.7u"
 			(at 0.000001 -1.430001 60)
 			(layer "B.Fab")
-			(uuid "ddfb2058-1c1f-4fa4-8422-7dc747adb16c")
+			(uuid "4a4632b3-f195-4ef5-8f0e-f39abedca7dc")
 			(effects
 				(font
 					(size 1 1)
@@ -29678,7 +29678,7 @@
 			(at 0 0 60)
 			(layer "B.Fab")
 			(hide yes)
-			(uuid "a93cfc46-b1ad-4262-9275-c1010f79c3a4")
+			(uuid "7eb1d223-1110-4e11-9514-8d1e2c1f3ddc")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -29690,7 +29690,7 @@
 			(at 0 0 60)
 			(layer "B.Fab")
 			(hide yes)
-			(uuid "d8308a17-aec3-460b-94f0-f6f982fa74d8")
+			(uuid "e67bee02-bcc8-40aa-bd36-6663e1686613")
 			(effects
 				(font
 					(size 1.27 1.27)
