@@ -3753,9 +3753,9 @@
 		)
 		(uuid "8ce5c7e0-4944-4672-a8d7-75054ffa7b9e")
 	)
-	(text "Differential Amplifier\nV_{out}= (V_{cap-}-V_{cap+})\n      ~{      8      }"
+	(text "Differential Amplifier\nV_{out}= 1.1(V_{bat+}-V_{bat-}-21)"
 		(exclude_from_sim no)
-		(at 105.41 63.5 0)
+		(at 104.14 64.135 0)
 		(effects
 			(font
 				(size 1.27 1.27)
