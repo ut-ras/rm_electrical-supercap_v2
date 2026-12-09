@@ -5684,7 +5684,7 @@
 		(uuid "e046aded-6c62-4e8b-954a-cb2abbfdb3cf")
 	)
 	(label "V_{sc, sense}-"
-		(at 111.125 100.33 180)
+		(at 109.855 100.33 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -12278,7 +12278,7 @@
 			)
 		)
 		(property "Value" "10p"
-			(at 171.45 148.971 0)
+			(at 172.72 148.59 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -15337,14 +15337,14 @@
 			)
 		)
 		(property "Value" "10p"
-			(at 163.83 148.971 0)
+			(at 160.02 148.59 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
+				(justify right)
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder"

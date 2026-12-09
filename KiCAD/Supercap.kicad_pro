@@ -86,15 +86,15 @@
           ""
         ],
         [
+          "clearance|130040000|83417422|ef4ef630-50ff-4f8b-8c45-2623322b020f|201dab71-f737-442c-b150-66c025f515e5",
+          ""
+        ],
+        [
           "clearance|130040000|85217422|0b0bd51a-f79f-4661-b352-65cc4a2d038a|f0c4cb23-9fda-4e17-8e6c-662db84d3fb0",
           ""
         ],
         [
-          "clearance|130165000|83292422|201dab71-f737-442c-b150-66c025f515e5|ef4ef630-50ff-4f8b-8c45-2623322b020f",
-          ""
-        ],
-        [
-          "lib_footprint_mismatch|98044000|111000000|63947688-96f8-4661-ad31-ed27f2374f87|00000000-0000-0000-0000-000000000000",
+          "copper_sliver|109051486|58285998|00000000-0000-0000-0000-000000000000|In2.Cu",
           ""
         ],
         [
@@ -104,14 +104,6 @@
         [
           "silk_edge_clearance|86764876|87721422|be838406-d901-4354-ab94-1dff1b7845b9|16e72601-95ef-4ade-ab1c-34055d6c79bc",
           "inductor moment"
-        ],
-        [
-          "silk_edge_clearance|91440000|105940000|30d138ad-364c-4311-bf7f-a7e35c052a1d|3be3ebb0-da42-4c04-8acf-68f5fc5b88f9",
-          ""
-        ],
-        [
-          "silk_edge_clearance|91440000|116060000|30d138ad-364c-4311-bf7f-a7e35c052a1d|59c15b62-9efc-4343-9c56-528f4c3135bb",
-          ""
         ],
         [
           "silk_edge_clearance|91440000|90705422|30d138ad-364c-4311-bf7f-a7e35c052a1d|109085a4-826f-4fca-a9ee-6b223f62e8e0",
@@ -335,7 +327,7 @@
       "internal_id": "",
       "mfg": "",
       "mpn": "",
-      "sch_revision": ""
+      "sch_revision": "C"
     },
     "layer_pairs": [],
     "layer_presets": [],
@@ -355,7 +347,20 @@
     "equivalence_files": []
   },
   "erc": {
-    "erc_exclusions": [],
+    "erc_exclusions": [
+      [
+        "power_pin_not_driven|2197100|704850|ce464373-1396-49b5-8974-a8ac15e8a213|00000000-0000-0000-0000-000000000000|/98ee8313-37ab-4329-91ab-b5710476f82f|/98ee8313-37ab-4329-91ab-b5710476f82f|",
+        ""
+      ],
+      [
+        "power_pin_not_driven|2197100|946150|4f9f843e-ef71-4d62-9683-3c3c8b69ac8f|00000000-0000-0000-0000-000000000000|/98ee8313-37ab-4329-91ab-b5710476f82f|/98ee8313-37ab-4329-91ab-b5710476f82f|",
+        ""
+      ],
+      [
+        "power_pin_not_driven|336550|857250|b1a1a799-402f-443b-9e27-601c2d752177|00000000-0000-0000-0000-000000000000|/98ee8313-37ab-4329-91ab-b5710476f82f/ee005c00-ec4f-437e-b20a-795d960ff7e7|/98ee8313-37ab-4329-91ab-b5710476f82f/ee005c00-ec4f-437e-b20a-795d960ff7e7|",
+        ""
+      ]
+    ],
     "meta": {
       "version": 0
     },
@@ -538,7 +543,7 @@
       "different_unit_net": "error",
       "duplicate_reference": "error",
       "duplicate_sheet_names": "error",
-      "endpoint_off_grid": "warning",
+      "endpoint_off_grid": "ignore",
       "extra_units": "error",
       "field_name_whitespace": "warning",
       "footprint_filter": "ignore",

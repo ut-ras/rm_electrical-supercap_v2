@@ -5,6 +5,9 @@
 	(uuid "98ee8313-37ab-4329-91ab-b5710476f82f")
 	(paper "A4")
 	(title_block
+		(title "Main Sheet")
+		(date "2026-12-09")
+		(rev "C")
 		(company "UT Robomaster")
 		(comment 1 "Robomaster")
 	)
@@ -1275,16 +1278,6 @@
 	)
 	(wire
 		(pts
-			(xy 110.49 106.045) (xy 120.65 106.045)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "a09251ec-1100-48aa-a538-0c7d82986509")
-	)
-	(wire
-		(pts
 			(xy 66.04 83.185) (xy 85.09 83.185)
 		)
 		(stroke
@@ -1692,7 +1685,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Connector_AMASS:AMASS_XT30PW-M_1x02_P2.50mm_Horizontal"
+		(property "Footprint" "Connector_AMASS:AMASS_XT30U-M_1x02_P5.0mm_Vertical"
 			(at 57.15 93.345 0)
 			(hide yes)
 			(show_name no)
@@ -2987,16 +2980,6 @@
 				(justify left)
 			)
 		)
-		(pin "+29V" output
-			(at 110.49 106.045 0)
-			(uuid "dd75057e-8744-4582-959d-5e331eb9bd5c")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
 		(pin "+2V94" output
 			(at 110.49 109.22 0)
 			(uuid "6e956677-cc5d-4ce3-b6d4-336b79ecfcd2")
@@ -3272,16 +3255,6 @@
 		(pin "+2V94" input
 			(at 120.65 109.22 180)
 			(uuid "e9822995-438f-48c4-a4c5-b3c6e0188051")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(pin "+29V" input
-			(at 120.65 106.045 180)
-			(uuid "b8a073c9-350b-4235-b6c9-1c034cd4343e")
 			(effects
 				(font
 					(size 1.27 1.27)
