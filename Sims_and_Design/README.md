@@ -1,70 +1,80 @@
 # Simulations and design
 
-Use this folder to choose a converter model, screen component losses, estimate PCB temperatures, or look up component and power-budget calculations. The [power-stage modeling slides](../UT%20Robomasters%20%E2%80%93%20Supercap%20Power%20Stage%20Modeling.pptx) explain the converter and control models. The [system overview](../UT%20Robomasters%20%E2%80%93%20Supercap%20System%20Overview.pptx) gives the project context.
+Use the [power-stage modeling slides](../UT%20Robomasters%20%E2%80%93%20Supercap%20Power%20Stage%20Modeling.pptx) alongside the converter models. The [system overview](../UT%20Robomasters%20%E2%80%93%20Supercap%20System%20Overview.pptx) shows how the supercap board fits into the robot.
 
-## Circuit simulations
+## Run a circuit simulation
 
 ### PLECS
 
-Open the model in PLECS Standalone with support for the saved 5.0 format. Each model keeps its component values, initial conditions, and controller settings in its initialization commands. Run the model and inspect the built-in scopes. The four models have different settings and simulation durations.
+Open one of these files in PLECS Standalone. The files are saved in format 5.0. Run the model and open its scopes to see the traces. Change component values, initial conditions, or controller settings in the model's initialization commands.
 
-| Open | Use it to study |
+| Open | Use it to see |
 | --- | --- |
-| [Boost Mode](Circuit%20Simulations/PLECS/Power%20Stage%20Simulation%20-%20Boost%20Mode.plecs) | Boost-mode regulation and battery current, inductor current, and supercapacitor voltage. |
-| [H-Bridge Switched Model](Circuit%20Simulations/PLECS/Power%20Stage%20Simulation%20-%20H-Bridge%20Switched%20Model.plecs) | Individual switches, gate commands, and the supercapacitor network. |
-| [Toy Model](Circuit%20Simulations/PLECS/Power%20Stage%20Simulation%20-%20Toy%20Model.plecs) | Simplified converter and control behavior using an ideal transformer. |
-| [Comprehensive Simulation - CT Control](Circuit%20Simulations/PLECS/Comprehensive%20Simulation%20-%20CT%20Control.plecs) | Continuous-time control with the model's own duty and capacitor-voltage thresholds. |
+| [Power Stage Simulation - Boost Mode.plecs](Circuit%20Simulations/PLECS/Power%20Stage%20Simulation%20-%20Boost%20Mode.plecs) | Boost regulation, battery and inductor current, and supercap voltage. |
+| [Power Stage Simulation - H-Bridge Switched Model.plecs](Circuit%20Simulations/PLECS/Power%20Stage%20Simulation%20-%20H-Bridge%20Switched%20Model.plecs) | The individual switches, gate commands, and supercap network. |
+| [Power Stage Simulation - Toy Model.plecs](Circuit%20Simulations/PLECS/Power%20Stage%20Simulation%20-%20Toy%20Model.plecs) | A simpler converter and controller built around an ideal transformer. |
+| [Comprehensive Simulation - CT Control.plecs](Circuit%20Simulations/PLECS/Comprehensive%20Simulation%20-%20CT%20Control.plecs) | Continuous-time control with its own duty and capacitor-voltage thresholds. |
 
-The [experimental C PLECS replica](https://github.com/ut-ras/rm_electrical-supercap_v2/tree/shreyansh/supercap-simulation/Sims_and_Design/Plecs_replica) lives on the `shreyansh/supercap-simulation` branch.
+The [experimental C PLECS replica](https://github.com/ut-ras/rm_electrical-supercap_v2/tree/shreyansh/supercap-simulation/Sims_and_Design/Plecs_replica) is on `shreyansh/supercap-simulation`.
 
 ### Simulink
 
-Use MATLAB with Simulink and a release that can open an R2026a model. Set the MATLAB Current Folder to [Circuit Simulations/Simulink](Circuit%20Simulations/Simulink/), run [Simulink_Params.m](Circuit%20Simulations/Simulink/Simulink_Params.m) to populate the base workspace, then open and run [Converter_simulink.slx](Circuit%20Simulations/Simulink/Converter_simulink.slx). This model shows converter and current-controller behavior. The script sets the bus voltage, initial inductor current and capacitor voltage, component values, and PI gains. Inspect the model scopes for results. [Simulink_Params.mat](Circuit%20Simulations/Simulink/Simulink_Params.mat) is a saved `Simulink.SimulationData.Dataset`. Use the script to initialize the scalar parameters.
+Use MATLAB with Simulink and a release that can open an R2026a model. Set the MATLAB Current Folder to [Circuit Simulations/Simulink](Circuit%20Simulations/Simulink/) and enter these commands in the Command Window.
 
-### Control and sizing calculations
+```matlab
+Simulink_Params
+open_system('Converter_simulink.slx')
+```
 
-Run [Capcitance_Values.m](Circuit%20Simulations/Control%20and%20Sizing/Capcitance_Values.m) in MATLAB to estimate input capacitance from the assumed ripple current, switching frequency, maximum duty ratio, and allowed voltage rise. The estimate prints in the Command Window. Run [Sensitivity_Error_Values.m](Circuit%20Simulations/Control%20and%20Sizing/Sensitivity_Error_Values.m) to read the stored sensitivity and error equations as MATLAB figure annotations. The [sensitivity equations PDF](Circuit%20Simulations/Control%20and%20Sizing/Sensitivity%20Equations%20%28RM%20Electrical%29.pdf) is a companion reference.
+Click **Run** and open the model scopes to see how the converter and current controller respond. Edit [Simulink_Params.m](Circuit%20Simulations/Simulink/Simulink_Params.m) to change the bus voltage, initial current or voltage, component values, and PI gains. [Simulink_Params.mat](Circuit%20Simulations/Simulink/Simulink_Params.mat) contains a saved simulation dataset.
 
-## Loss analysis
+## Screen converter losses
 
-Use [Loss_Analysis.m](Loss%20Analysis/Loss_Analysis.m) to screen inductor and MOSFET combinations for steady-state CCM converter losses and operating limits. Use MATLAB R2021a or newer as recommended in the [analysis notes](Loss%20Analysis/Loss_Analysis_Notes.txt). From [Loss Analysis](Loss%20Analysis/), run `test_loss_analysis` for the import and numerical regression checks and `Loss_Analysis` for the component sweep. Set operating conditions at the top of the script. The run leaves imported tables and results in the MATLAB workspace and writes the per-point comparison, component summary, imported-part tables, and gate-resistor bypass estimate as CSVs in `Loss Analysis/Loss_Results/`. The notes explain how unknown loss terms affect screening.
+Open [Loss_Analysis.m](Loss%20Analysis/Loss_Analysis.m) to compare inductors and MOSFETs in steady-state CCM. The [analysis notes](Loss%20Analysis/Loss_Analysis_Notes.txt) recommend MATLAB R2021a or newer. Set operating conditions at the top of the script.
 
-The scripts expect these exact filenames under `Loss Analysis/Loss_Data/`.
+Both commands below need the same four files under [Loss Analysis/Loss_Data](Loss%20Analysis/Loss_Data/). The two MOSFET CSVs are still missing.
 
 | Input | Status |
 | --- | --- |
-| [Power_Inductor.xlsx](Loss%20Analysis/Loss_Data/Power_Inductor.xlsx) | Restored using the byte-identical Coilcraft workbook from the selection folder. MATLAB imported 561 parts, starting with `XGL3020-101`. |
-| [Wurth_Power_Inductors.xlsx](Loss%20Analysis/Loss_Data/Wurth_Power_Inductors.xlsx) | Restored using the byte-identical Würth workbook from the selection folder. MATLAB imported 16 parts, starting with `74437636352702`. |
-| `Mouser_MOSFETs.csv` | Missing. The notes identify the source as `MouserSearchDownload (1).csv`, a Mouser export for `IQE020N04LM6CGSCATMA1`. The source file could not be located. |
-| `MOSFET_candidates.csv` | Missing. This is the curated datasheet table in canonical SI columns. The notes and regression test describe some expected values. No matching CSV was located. |
+| [Power_Inductor.xlsx](Loss%20Analysis/Loss_Data/Power_Inductor.xlsx) | Present. MATLAB imported 561 Coilcraft parts. |
+| [Wurth_Power_Inductors.xlsx](Loss%20Analysis/Loss_Data/Wurth_Power_Inductors.xlsx) | Present. MATLAB imported 16 Würth parts. |
+| `Mouser_MOSFETs.csv` | Missing. The notes name `MouserSearchDownload (1).csv` as the source export for `IQE020N04LM6CGSCATMA1`. |
+| `MOSFET_candidates.csv` | Missing. This is the curated MOSFET datasheet table in SI columns. |
 
-The two restored workbooks match the historical inputs in commit `9677f67`. The full sweep and regression require both missing CSVs. Recover the original vendor export and datasheet table before rerunning them.
+Once both CSVs are in place, set the MATLAB Current Folder to [Loss Analysis](Loss%20Analysis/) and run the following commands.
 
-[Magnetics_Design.m](Inductor%20Design%20%26%20Selection/Magnetics_Design.m) defines `RR` as **half** the peak-to-peak ripple divided by average inductor current. [Loss_Analysis.m](Loss%20Analysis/Loss_Analysis.m) defines `rippleRatio` as the **full** peak-to-peak ripple divided by average inductor current. For the same waveform, `rippleRatio = 2 * RR`. An `RR` of 0.20 corresponds to a loss-analysis ratio of 0.40. The scripts retain their existing defaults.
+```matlab
+test_loss_analysis
+Loss_Analysis
+```
 
-## PCB heat calculation
+The first command checks imports and calculations. The second leaves tables in the workspace and writes CSVs to `Loss_Results/` beside the script. Start with `component_summary.csv` for the component comparison and `component_comparison.csv` for the individual operating points.
 
-Use the [heat calculator README](PCB_HeatCalculation/README.md) to estimate MOSFET temperature and screen current limits across PCB and chassis-cooling cases. In [PCB_HeatCalculation](PCB_HeatCalculation/), install the Python dependencies from [requirements.txt](PCB_HeatCalculation/requirements.txt) and run [main.py](PCB_HeatCalculation/main.py). The settings in `main.py` and the supplied [thermal matrices](PCB_HeatCalculation/thermal_matrices.npz) are the inputs. The [matrix metadata](PCB_HeatCalculation/matrix_metadata.json) records the matrix assumptions. Results go to `results/screen.csv` and `results/equilibrium.csv` beside the script. The [verification record](PCB_HeatCalculation/results/verification.txt) and [run log](PCB_HeatCalculation/run_log.txt) describe the previous run and numerical comparison.
+When comparing results with [Magnetics_Design.m](Inductor%20Design%20%26%20Selection/Magnetics_Design.m), check the ripple convention. Its `RR` is **half** the peak-to-peak ripple divided by average inductor current. In `Loss_Analysis.m`, `rippleRatio` uses the **full** peak-to-peak ripple. For the same waveform, `RR = 0.20` means `rippleRatio = 0.40`.
 
-## Inductor design and selection
+## Estimate PCB temperatures
 
-Run [Magnetics_Design.m](Inductor%20Design%20%26%20Selection/Magnetics_Design.m) in MATLAB for the winding and air-gap estimates. Edit the operating and core assumptions in the script and read the estimates in the Command Window. Open [3A Isat.xlsx](Inductor%20Design%20%26%20Selection/3A%20Isat.xlsx) in Excel to browse the inductor export by inductance, current rating, saturation current, and resistance. Use the verified workbooks in [Loss_Data](Loss%20Analysis/Loss_Data/) to browse the Coilcraft and Würth candidates used by the loss screen.
+Run `python main.py` from `PCB_HeatCalculation` to screen MOSFET temperatures and current limits for different cooling setups. The [PCB heat calculator README](PCB_HeatCalculation/README.md) has the Python setup, input settings, CSV paths, and instructions for reading the results.
 
-The [alternate Coilcraft export](Inductor%20Design%20%26%20Selection/Alternate%20Vendor%20Exports/Power%20Inductor.xlsx) and [alternate Würth export](Inductor%20Design%20%26%20Selection/Alternate%20Vendor%20Exports/Power%20Inductors2.xlsx) contain different data. Their roles in the selection process are open for review.
+## Size and select components
 
-## Pi filter
+- Run [Magnetics_Design.m](Inductor%20Design%20%26%20Selection/Magnetics_Design.m) in MATLAB for winding and air-gap estimates. Edit the operating and core assumptions in the script. The estimates print in the Command Window.
+- Open [3A Isat.xlsx](Inductor%20Design%20%26%20Selection/3A%20Isat.xlsx) in Excel to browse inductor ratings. The loss screen uses the two workbooks in `Loss Analysis/Loss_Data/`. The [alternate vendor exports](Inductor%20Design%20%26%20Selection/Alternate%20Vendor%20Exports/) contain different data and still need a decision on how to use them.
+- Run [Capcitance_Values.m](Circuit%20Simulations/Control%20and%20Sizing/Capcitance_Values.m) in MATLAB for an input capacitance estimate. Edit the current, switching frequency, duty limit, and allowed voltage rise in the script and read the estimate in the Command Window.
+- Run [Sensitivity_Error_Values.m](Circuit%20Simulations/Control%20and%20Sizing/Sensitivity_Error_Values.m) in MATLAB to see the stored sensitivity and error equations as figure annotations. [Sensitivity Equations (RM Electrical).pdf](Circuit%20Simulations/Control%20and%20Sizing/Sensitivity%20Equations%20%28RM%20Electrical%29.pdf) is the companion reference.
 
-- Open the [design workbook](Pi%20Filter/PI%20Filter%20Values%20%28RM_Electrical%20%2726%29.xlsx) in Excel for saved component calculations. The [saved solutions](Pi%20Filter/pi_filter_solutions.xlsx) are a separate six-column result set.
-- Run [PI_Filter_Values.m](Pi%20Filter/PI_Filter_Values.m) in MATLAB to sweep capacitor and resistor values for the inductor and frequency set in the script. It writes the three-column `pi_filter_sweep.xlsx` beside the script, keeping the saved solutions available for comparison.
-- Run [Bode_plotting.m](Pi%20Filter/Bode_plotting.m) in MATLAB to plot the specified transfer function. Run [RobomasterFilter.m](Pi%20Filter/RobomasterFilter.m) with Control System Toolbox to evaluate filter damping and frequency response from the inline component and ESR values. Results appear in figures and, for `RobomasterFilter.m`, the Command Window.
+## Design the Pi filter
 
-## Power budget
+- Open [PI Filter Values (RM_Electrical '26).xlsx](Pi%20Filter/PI%20Filter%20Values%20%28RM_Electrical%20%2726%29.xlsx) in Excel for the component calculations and [pi_filter_solutions.xlsx](Pi%20Filter/pi_filter_solutions.xlsx) for the saved six-column result set.
+- Run [PI_Filter_Values.m](Pi%20Filter/PI_Filter_Values.m) in MATLAB to sweep capacitance and resistance. Set the inductor and target frequency in the script. It writes `pi_filter_sweep.xlsx` beside the script.
+- Run [Bode_plotting.m](Pi%20Filter/Bode_plotting.m) in MATLAB for the transfer-function plot. For damping and frequency response based on the component and ESR values in the script, run [RobomasterFilter.m](Pi%20Filter/RobomasterFilter.m) with Control System Toolbox. It shows figures and prints the filter characteristics in the Command Window.
 
-Open [Power Consumption, Efficiency.xlsx](Power%20Budget/Power%20Consumption%2C%20Efficiency.xlsx) in Excel and use the Housekeeping Calculations worksheet. Edit component supply currents, quantities, switching frequency, and gate charge there. The worksheet calculates per-rail current and total housekeeping power.
+## Check the power budget
 
-## Review with BaRho80
+Open [Power Consumption, Efficiency.xlsx](Power%20Budget/Power%20Consumption%2C%20Efficiency.xlsx) in Excel. On **Housekeeping Calculations**, enter component supply currents, quantities, switching frequency, and gate charge. Read each rail's current and the total housekeeping power on that sheet.
 
-- Recover the two missing loss CSVs and confirm the intended use of the alternate inductor exports.
-- Compare the [boost autosave](Circuit%20Simulations/PLECS/Review/Power%20Stage%20Simulation%20-%20Boost%20Mode.plecs.autosave), [sensitivity autosave](Circuit%20Simulations/Control%20and%20Sizing/Review/Sensitivity_Error_Values.asv), and [filter autosave](Pi%20Filter/Review/PI_Filter_Values.asv) with their saved models or scripts. They contain substantive differences. The filter autosave still uses the historical workbook filename.
-- Confirm the role of the [R2025b Simulink copy](Circuit%20Simulations/Simulink/Review/Converter_simulink.slx.r2025b), [scalar parameter backup](Circuit%20Simulations/Simulink/Review/Simulink_Params.mat.backup), and [historical Model Advisor report](Circuit%20Simulations/Simulink/Review/Model%20Advisor%20report.html). The main model was saved in R2026a and has different settings from the older copy.
-- Review the [C test stub](Review/StepSimulation.c) and [audio scratch files](Review/Audio%20Scratch/) for eventual removal. The MATLAB audio script and the published chirp PDF contain different code.
+## Files to review with BaRho80
+
+- The [boost](Circuit%20Simulations/PLECS/Review/Power%20Stage%20Simulation%20-%20Boost%20Mode.plecs.autosave), [sensitivity](Circuit%20Simulations/Control%20and%20Sizing/Review/Sensitivity_Error_Values.asv), and [Pi filter](Pi%20Filter/Review/PI_Filter_Values.asv) autosaves differ from their saved workflows. The filter autosave can overwrite `pi_filter_solutions.xlsx` in its working folder.
+- The [R2025b model copy](Circuit%20Simulations/Simulink/Review/Converter_simulink.slx.r2025b), [scalar parameter backup](Circuit%20Simulations/Simulink/Review/Simulink_Params.mat.backup), and [historical Model Advisor report](Circuit%20Simulations/Simulink/Review/Model%20Advisor%20report.html) are kept with the Simulink files.
+- The [C test stub](Review/StepSimulation.c) and [audio scratch files](Review/Audio%20Scratch/) are kept for review. The script and PDF in the audio folder contain different code.

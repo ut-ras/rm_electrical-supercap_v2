@@ -1,30 +1,28 @@
 # Supercap thermal model
 
-Step-by-step Python rewrite of the Lead Review version. Same equations and data, with ordinary dictionaries instead of custom classes, explicit loops, and smaller functions in the main runner. AI-assisted model for engineering review, not hardware qualification.
+Use this Python model to estimate MOSFET junction temperatures and screen current limits for different PCB and chassis cooling setups. This version uses the Lead Review equations and inputs in Python.
 
 ## Run it
 
-Open this folder in VS Code. In its terminal, run:
+Open a terminal in `Sims_and_Design/PCB_HeatCalculation` and run the following commands.
 
-    python -m pip install -r requirements.txt
-    python main.py
+```sh
+python -m pip install -r requirements.txt
+python main.py
+```
 
-Change inputs at the top of main.py. The two CSV result files are recalculated and overwritten on each run; they are never used as model inputs.
+Edit the settings at the top of [main.py](main.py). Keep [thermal_matrices.npz](thermal_matrices.npz) beside the script. It contains the thermal-response matrices derived from the PCB geometry. [matrix_metadata.json](matrix_metadata.json) records their assumptions. Rebuilding the PCB mesh requires the original engineering package.
 
-## Read the code in this order
+The script overwrites both CSVs in `results/` each time it runs.
 
-1. main.py: the settings at the top, then find_commands (loop over M), check_temperature (calculate heat and temperature), highest_current (choose the largest passing current), and equilibrium_temperature (iterate the selected case). run connects them all.
-2. electrical.py: begin with rms_current and half_bridge_loss. These are the lecture equations. Next read conversion_point, split_period, solve_cycle and operating_point. Each PWM phase stores its switch states, voltage, resistance, and integrals in a dictionary. The exact RL solution gives the current at the end of each interval; chaining intervals and setting start equal to end gives the periodic current. Five-point numerical integration gives mean current and mean-square current. RMS is the square root of the mean square. dc_losses, switching_losses and gate_and_driver_losses calculate the heat.
-3. thermal.py: start with tab_resistance (thickness divided by conductivity times area) and temperature (sum heat from each source times its thermal resistance). add_chassis and add_tab_paths use linear algebra to connect the heat paths. solve updates temperature until the electrical and thermal predictions agree.
+- `results/screen.csv` lists the current-valid cases with RMS current, losses, a temperature indicator, and pass/fail flags.
+- `results/equilibrium.csv` shows the iterated temperatures for the selected commands.
 
-The NumPy matrices and the SciPy root solver are retained because replacing these with a much simpler approximation would change the model. The default discrete sweep does not need the optional unquantized current root solver, but it remains available. The stored PCB matrices are inputs from the earlier geometry analysis, not temperature lookup tables. Rebuilding the PCB mesh requires the original engineering package.
+## Where to look in the code
 
-## Output
-
-- results/screen.csv: current-valid screening cases with RMS, losses, temperature indicator and pass/fail flags.
-- results/equilibrium.csv: iterated temperatures for the selected commands.
-- results/verification.txt: comparison of this rewrite against Lead Review.
-- run_log.txt: console output from a fresh default run.
+- `main.py` sweeps the PWM command in `find_commands`, picks the highest current that passes the initial checks, and runs `equilibrium_temperature`.
+- `electrical.py` calculates the periodic inductor current in `solve_cycle`, integrates the waveform for mean and RMS current, and calculates conduction, switching, and gate losses. The optional unquantized current solver uses SciPy.
+- `thermal.py` applies the stored thermal matrices, adds the chassis and tab heat paths, and iterates the electrical and thermal predictions in `solve`.
 
 ## Inputs and equations
 
@@ -40,4 +38,4 @@ Thermal model: T = Tambient + Z * P, where Z is a matrix of self and mutual ther
 
 The screen evaluates losses at uniform target junction temperature and estimates a heat-balance indicator. It is not the actual equilibrium temperature; very high indicators are failures, not physical temperature predictions. The cold check tests current limits at ambient, not startup dynamics. For every cooling group the detailed model iterates the highest-current command passing both initial checks. Four of 96 selected equilibria still exceed the target slightly. The script does not try lower commands after a failed equilibrium or certify the entire allowed range. Both current constraints and actual converged junction temperature must pass. No firmware limits or fabrication approval should be based on these numbers alone.
 
-The default run was repeated after rewriting: all 1,760 screening rows and 96 selected equilibrium rows matched Lead Review exactly in the exported numerical values and flags. 92 selected cases met the modeled limits. The same scope and limitations apply; the full rejected-command export, unquantized benchmark and exhaustive equilibrium option remain in Supercap_Model_PWM. This is regression testing, not physical validation.
+The saved [verification record](results/verification.txt) compares this Python rewrite with Lead Review. All 1,760 screening rows and 96 selected equilibrium rows matched in the exported values and flags. In the [default run log](run_log.txt), 92 of the 96 selected cases met the modeled limits. Hardware validation is still needed.
