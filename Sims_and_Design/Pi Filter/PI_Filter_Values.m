@@ -30,6 +30,8 @@ R_list_kOhm = R_list * 1e-3;
 T = table(C_list_uF', R_list_kOhm', a_list', ...
     'VariableNames', {'C_uF', 'R_kOhm', 'a'});
 
-writetable(T, 'pi_filter_solutions.xlsx', 'WriteMode', 'overwrite');
+% Keep the tracked solution workbook as a reference and write this sweep beside the script.
+outputFile = fullfile(fileparts(mfilename('fullpath')), 'pi_filter_sweep.xlsx');
+writetable(T, outputFile, 'WriteMode', 'overwrite');
 
-disp(['Exported ' num2str(height(T)) ' valid points to pi_filter_solutions.xlsx']);
+fprintf('Exported %d valid points to %s\n', height(T), outputFile);

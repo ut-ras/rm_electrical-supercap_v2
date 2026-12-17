@@ -1,9 +1,9 @@
 Run Loss_Analysis.m in MATLAB (R2021a or newer recommended).
 Run test_loss_analysis to verify import and numerical regressions.
 
-The attached Coilcraft workbook is copied into Loss_Data/Power_Inductor.xlsx.
-It is read directly, including its metadata and row-4 headers. Add MOSFET
-rows to Loss_Data/MOSFET_candidates.csv, or point mosfetFile to an XLSX.
+The archived Coilcraft workbook is restored at Loss_Data/Power_Inductor.xlsx.
+It is read directly, including its metadata and row-4 headers. See the parent
+README for the required Mouser and datasheet CSV inputs and their status.
 All inductors are crossed with all MOSFET rows and operating points.
 The same MOSFET is assumed in every switch position. Different HS/LS parts
 require extending the model. Per-point outputs go to
@@ -282,14 +282,17 @@ Gate-driver schematic screenshot: /Users/pulunzhou/Screenshots/screenshot-2026-1
 https://www.onsemi.com/download/data-sheet/pdf/ncp5109-d.pdf
 https://www.infineon.com/assets/row/public/documents/24/49/infineon-iqdh35n03lm5cgsc-datasheet-en.pdf
 https://www.ti.com/lit/an/slvaeq9/slvaeq9.pdf
-User's Power Inductor.xlsx; existing Simulink_Params.m and Converter schematic.
+User's Power Inductor.xlsx; Simulink_Params.m in ../Circuit Simulations/Simulink/;
+Converter schematic.
 
 OCTOBER 23 2026 UPDATE: WURTH INDUCTORS AND MOUSER MOSFET
 
 New vendor files were copied (originals untouched) into Loss_Data:
 Wurth_Power_Inductors.xlsx <- "Power Inductors2.xlsx" (16 Wurth parts)
 Mouser_MOSFETs.csv <- "MouserSearchDownload (1).csv" (IQE020N04LM6CGSCATMA1)
-The folder's "Power Inductor.xlsx" is byte-identical to the Coilcraft file.
+The two restored Loss_Data workbooks match the tracked copies from 9677f67.
+The similarly named exports under ../Inductor Design & Selection/Alternate
+Vendor Exports/ contain different data. The Mouser CSV remains missing.
 Loss_Analysis.m now takes lists: inductorFiles and mosfetVendorFiles.
 
 Wurth catalog exports have unit-free SI cells (L0 in H, RDC,typ in Ohm,
