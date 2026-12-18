@@ -1,41 +1,39 @@
-# Supercap thermal model
+# PCB heat calculator
 
-Use this Python model to estimate MOSFET junction temperatures and screen current limits for different PCB and chassis cooling setups. This version uses the Lead Review equations and inputs in Python.
+Use this to estimate MOSFET junction temperatures and see which current commands pass for different PCB and chassis cooling setups. It uses the equations and inputs from Lead Review.
 
 ## Run it
 
-Open a terminal in `Sims_and_Design/PCB Heat Calculation` and run the following commands.
+Open a terminal in `Sims_and_Design/PCB Heat Calculation` and run these commands.
 
 ```sh
 python -m pip install -r requirements.txt
 python main.py
 ```
 
-Edit the settings at the top of [main.py](main.py). Keep [Thermal%20Matrices.npz](Thermal%20Matrices.npz) beside the script. It contains the thermal-response matrices derived from the PCB geometry. [Matrix%20Metadata.json](Matrix%20Metadata.json) records their assumptions. Rebuilding the PCB mesh requires the original engineering package.
+Change the settings at the top of [main.py](main.py). Keep [Thermal Matrices.npz](Thermal%20Matrices.npz) next to the script. It has the thermal responses from the board geometry. The assumptions are in [Matrix Metadata.json](Matrix%20Metadata.json). You'll need the original engineering files to rebuild the mesh.
 
-The script overwrites both CSVs in `results/` each time it runs.
+Each run overwrites these two files.
 
-- `results/screen.csv` lists the current-valid cases with RMS current, losses, a temperature indicator, and pass/fail flags.
-- `results/equilibrium.csv` shows the iterated temperatures for the selected commands.
+- `results/screen.csv` has the current-valid cases, including RMS current, losses, a temperature indicator, and flags.
+- `results/equilibrium.csv` has the settled temperatures for the selected commands.
 
-## Where to look in the code
+## How to read the CSVs
 
-- `main.py` sweeps the PWM command in `find_commands`, picks the highest current that passes the initial checks, and runs `equilibrium_temperature`.
-- `electrical.py` calculates the periodic inductor current in `solve_cycle`, integrates the waveform for mean and RMS current, and calculates conduction, switching, and gate losses. The optional unquantized current solver uses SciPy.
-- `thermal.py` applies the stored thermal matrices, adds the chassis and tab heat paths, and iterates the electrical and thermal predictions in `solve`.
+Start with the flags in `screen.csv`. The screen assumes the FETs are at the target junction temperature and checks the estimated heat balance. A very high indicator means the case failed the screen. Use `equilibrium.csv` for the calculated junction temperature. The cold check only tests the current at ambient temperature.
 
-## Inputs and equations
+For each cooling group, the script picks the highest-current command that passes the initial checks and solves for its equilibrium temperature. If that temperature is too high, the run stops there for that group. Check both current limits and the final junction temperature before counting a case as passing.
 
-Confirmed inputs: 24 V battery, 3 A average battery current magnitude, 150 kHz, and the complementary PWM scheme D1=(1+M)/2, D2=(1-M)/2. We interpret 0.002 resolution as the increment in M; the implementation of the resulting 0.001 per-leg change still needs verification. This is not an active-time fraction. M is a conversion command, not necessarily the loaded voltage ratio. Current is solved at each discrete command rather than set independently.
+The [verification record](results/verification.txt) shows that the 1,760 screen rows and 96 equilibrium rows matched the Lead Review exports. In the [default run](Run%20Log.txt), 92 of the 96 selected cases met the modeled limits. Hardware still needs its own checks before these results can inform firmware limits or board approval.
 
-Assumed inputs: 26.67 A instantaneous inductor peak limit (meaning unconfirmed), 27 uH, 100 ns dead time, 40 ns minimum pulse (in electrical.py), 40 C ambient, 100 C junction target, 1/2/2.76/3 V internal capacitor voltages, and continuous operation at each command. Actual current bursts and controller behavior have not been established. Only CCM and useful power transfer in the requested direction are considered. No transient or DCM model.
+## Model settings
 
-Lecture single-half-bridge losses: Irms = sqrt(Iavg^2 + ripple_pp^2/12); P = Irms^2 * Ron + 2 * Coss * Vbus^2 * fs. The lecture comparison doubles this for two switching legs. Detailed losses include numerical waveform conduction, dead-time diode, Coss, overlap, reverse recovery and gate losses. The lecture-hybrid thermal case changes only the FET loss inputs, not the battery power balance or other heat sources.
+The defaults use a 24 V battery, 3 A average battery current magnitude, and 150 kHz. The two PWM legs use `D1 = (1 + M)/2` and `D2 = (1 - M)/2`. Use `M` as the PWM command. The sweep changes it by 0.002 and solves the current at each step. That gives a 0.001 duty step on each leg. Check that the hardware can make that step.
 
-Thermal model: T = Tambient + Z * P, where Z is a matrix of self and mutual thermal responses in K/W and P contains board heat sources. The tab-to-chassis path includes a 0.25 mm compressed pad, 6 W/mK conductivity, 5 mm^2 effective area per FET, 0.6 mm aluminum spacer, one sheet interface and estimated contact resistances. Chassis air/spreading resistance is assumed 3+1 K/W. The 1 oz ground-contact data assume about 324 mm^2 and 0.0007 m^2 K/W areal resistance; the improved 2 oz case assumes 380 mm^2, different contact locations and 0.0001 m^2 K/W. Copper thickness, ground location and ground interface improvements are bundled in the stored matrices, not independently adjustable here. Final PCB routing, contact area, chassis cooling, insulation and tolerances still need validation. Device variants modeled are IQE020N04LM6CGSC and IQE013N04LM6CGSC.
+The run assumes 27 µH, 100 ns dead time, a 40 ns minimum pulse in `electrical.py`, 40 °C ambient, and a 100 °C junction target. It uses internal supercap voltages of 1, 2, 2.76, and 3 V. It treats 26.67 A as the instantaneous inductor peak limit. Confirm what that limit means and how the controller handles current bursts. The model covers continuous-conduction, steady operation with power flowing in the requested direction.
 
-## Interpreting the results
+[electrical.py](electrical.py) solves the periodic inductor waveform and calculates the FET and gate losses. The lecture comparison uses `Irms = sqrt(Iavg^2 + ripple_pp^2/12)` and `P = Irms^2 * Ron + 2 * Coss * Vbus^2 * fs` per half bridge. The detailed model also accounts for dead-time diode, overlap, and reverse-recovery losses. The lecture-hybrid case swaps only the FET losses.
 
-The screen evaluates losses at uniform target junction temperature and estimates a heat-balance indicator. It is not the actual equilibrium temperature; very high indicators are failures, not physical temperature predictions. The cold check tests current limits at ambient, not startup dynamics. For every cooling group the detailed model iterates the highest-current command passing both initial checks. Four of 96 selected equilibria still exceed the target slightly. The script does not try lower commands after a failed equilibrium or certify the entire allowed range. Both current constraints and actual converged junction temperature must pass. No firmware limits or fabrication approval should be based on these numbers alone.
+[thermal.py](thermal.py) uses `T = Tambient + Z * P` to turn each heat source's power into a temperature rise. It adds the tab and chassis paths and iterates the losses and temperatures together. The modeled FETs are IQE020N04LM6CGSC and IQE013N04LM6CGSC.
 
-The saved [verification record](results/verification.txt) compares this Python rewrite with Lead Review. All 1,760 screening rows and 96 selected equilibrium rows matched in the exported values and flags. In the [default run log](Run%20Log.txt), 92 of the 96 selected cases met the modeled limits. Hardware validation is still needed.
+The chassis path uses a 0.25 mm compressed pad at 6 W/mK, 5 mm² per FET, a 0.6 mm aluminum spacer, one sheet interface, and estimated contact resistances. Air and spreading resistances are assumed to be 3 and 1 K/W. The 1 oz ground case uses about 324 mm² of contact area and 0.0007 m² K/W of areal resistance. The 2 oz case uses 380 mm², different contact locations, and 0.0001 m² K/W. These differences are built into the matrices. Verify the final routing, contacts, cooling, insulation, and tolerances on the board.
