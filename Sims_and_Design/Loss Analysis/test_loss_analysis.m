@@ -1,8 +1,8 @@
 function test_loss_analysis()
 %TEST_LOSS_ANALYSIS Numerical regression, import units and missing-data tests.
 root=fileparts(mfilename('fullpath'));
-L=import_loss_parts(fullfile(root,'Loss_Data','Power_Inductor.xlsx'),"inductor");
-F=import_loss_parts(fullfile(root,'Loss_Data','MOSFET_candidates.csv'),"mosfet");
+L=import_loss_parts(fullfile(root,'Loss Data','Coilcraft Power Inductor.xlsx'),"inductor");
+F=import_loss_parts(fullfile(root,'Loss Data','MOSFET_candidates.csv'),"mosfet");
 assert(height(L)>100);
 assert(L.PartNumber(1)=="XGL3020-101");
 near(L.L_H(1),0.1e-6); near(L.DCR_Ohm(1),2e-3);
@@ -101,7 +101,7 @@ assert(failed,'Ambiguous unitless vendor values must be rejected.');
 writecell({'Part Number','L (uH)','RDC typ (mOhm)';'vendor',33,4.3},file);
 u=import_loss_parts(file,"inductor"); near(u.L_H,33e-6); near(u.DCR_Ohm,4.3e-3);
 % Wurth catalog export: numeric order codes, unit-free SI cells, IR=Irms.
-W=import_loss_parts(fullfile(root,'Loss_Data','Wurth_Power_Inductors.xlsx'),"inductor");
+W=import_loss_parts(fullfile(root,'Loss Data','Wurth Power Inductors.xlsx'),"inductor");
 assert(height(W)==16 && W.PartNumber(1)=="74437636352702");
 near(W.L_H(1),27e-6); near(W.DCR_Ohm(1),1.48e-3);
 near(W.Irms_A(1),49.3); near(W.Isat_A(1),52.1);
@@ -115,7 +115,7 @@ catch e
 end
 assert(failed,'33 H must be flagged as a unit mistake.');
 % Mouser export plus datasheet merge (prefix match on packaging suffix).
-M=import_loss_parts(fullfile(root,'Loss_Data','Mouser_MOSFETs.csv'),"mosfet");
+M=import_loss_parts(fullfile(root,'Loss Data','Mouser_MOSFETs.csv'),"mosfet");
 assert(M.PartNumber(1)=="IQE020N04LM6CGSCATMA1");
 near(M.Vds_V(1),40); near(M.Rds_Ohm(1),2.05e-3); near(M.Qg_C(1),25e-9);
 assert(isnan(M.Ciss_F(1)));

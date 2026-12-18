@@ -1,6 +1,6 @@
 %% Spreadsheet-driven supercapacitor converter loss screening
 % Run this script. Results and imported tables remain in the workspace.
-% See Loss_Analysis_Notes.txt for equations, units, limitations and sources.
+% See Loss Analysis Notes.txt for equations, units, limitations and sources.
 % This is a CCM screening model, not a thermal or switching simulation.
 baseDir = fileparts(mfilename('fullpath'));
 addpath(baseDir);
@@ -42,12 +42,12 @@ cfg.bufferESR_Ohm = NaN;        % Effective high-voltage bus capacitor ESR
 % Unknown core/AC winding/buffer/driver overhead stays NaN, not zero.
 
 % Add more vendor exports to these lists; every inductor meets every MOSFET.
-inductorFiles = fullfile(baseDir,'Loss_Data',{'Power_Inductor.xlsx', ... % Coilcraft
-    'Wurth_Power_Inductors.xlsx'});                                      % Wurth catalog
-mosfetVendorFiles = fullfile(baseDir,'Loss_Data',{'Mouser_MOSFETs.csv'});
+inductorFiles = fullfile(baseDir,'Loss Data',{'Coilcraft Power Inductor.xlsx', ... % Coilcraft
+    'Wurth Power Inductors.xlsx'});                                      % Wurth catalog
+mosfetVendorFiles = fullfile(baseDir,'Loss Data',{'Mouser_MOSFETs.csv'});
 % Datasheet table (canonical SI columns) supplies the dynamic data Mouser
 % lacks and overrides Mouser's typical Qg; see merge_mosfet_data.m.
-mosfetDatasheetFile = fullfile(baseDir,'Loss_Data','MOSFET_candidates.csv');
+mosfetDatasheetFile = fullfile(baseDir,'Loss Data','MOSFET_candidates.csv');
 inductorTables = cellfun(@(f) import_loss_parts(f,"inductor"),inductorFiles,'UniformOutput',false);
 inductors = vertcat(inductorTables{:});
 [~,firstRow] = unique(inductors.PartNumber,'stable');
@@ -76,7 +76,7 @@ componentSummary=table(inductorNames,mosfetNames, ...
 [~,loc]=ismember(componentSummary.Inductor,inductors.PartNumber);
 componentSummary.InductorSource=inductors.Source(loc);
 componentSummary=sortrows(componentSummary,{'WorstScreenFailures','MaxKnownLossSubtotal_W'});
-outDir = fullfile(baseDir,'Loss_Results');
+outDir = fullfile(baseDir,'Loss Results');
 if ~isfolder(outDir), mkdir(outDir); end
 writetable(results,fullfile(outDir,'component_comparison.csv'));
 writetable(componentSummary,fullfile(outDir,'component_summary.csv'));

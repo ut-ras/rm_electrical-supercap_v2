@@ -1,6 +1,6 @@
 """Thermal side of the model.
 
-The PCB is represented by precomputed matrices (thermal_matrices.npz) where
+The PCB is represented by precomputed matrices (Thermal Matrices.npz) where
 z[i, j] is the temperature rise at heat source i, in K, for 1 W put into
 heat source j. This file adds the chassis and the FET tab cooling paths on
 top of those, then iterates electrical and thermal results until they agree.
@@ -107,7 +107,7 @@ def response(part, case, settings):
     """Thermal matrix for a part and cooling case. Also returns the copper
     thickness (um) that goes with the case."""
     info = CASES[case]
-    with np.load(ROOT / 'thermal_matrices.npz') as matrices:
+    with np.load(ROOT / 'Thermal Matrices.npz') as matrices:
         z = matrices[info['matrix']].copy()
 
     # Correct the FET self-heating terms if this part's Rjc differs

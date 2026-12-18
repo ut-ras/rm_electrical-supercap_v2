@@ -1,13 +1,13 @@
 Run Loss_Analysis.m in MATLAB (R2021a or newer recommended).
 Run test_loss_analysis to verify import and numerical regressions.
 
-The archived Coilcraft workbook is restored at Loss_Data/Power_Inductor.xlsx.
+The archived Coilcraft workbook is restored at Loss Data/Coilcraft Power Inductor.xlsx.
 It is read directly, including its metadata and row-4 headers. See the parent
 README for the required Mouser and datasheet CSV inputs and their status.
 All inductors are crossed with all MOSFET rows and operating points.
 The same MOSFET is assumed in every switch position. Different HS/LS parts
 require extending the model. Per-point outputs go to
-Loss_Results/component_comparison.csv. component_summary.csv aggregates the
+Loss Results/component_comparison.csv. component_summary.csv aggregates the
 worst screen-failure count and largest known-loss subtotal across sampled
 points for each component pair. No favorable single point constitutes a
 pass across the range. The subtotal still excludes unknown losses.
@@ -287,10 +287,10 @@ Converter schematic.
 
 OCTOBER 23 2026 UPDATE: WURTH INDUCTORS AND MOUSER MOSFET
 
-New vendor files were copied (originals untouched) into Loss_Data:
-Wurth_Power_Inductors.xlsx <- "Power Inductors2.xlsx" (16 Wurth parts)
+New vendor files were copied (originals untouched) into Loss Data:
+Wurth Power Inductors.xlsx <- "Power Inductors2.xlsx" (16 Wurth parts)
 Mouser_MOSFETs.csv <- "MouserSearchDownload (1).csv" (IQE020N04LM6CGSCATMA1)
-The two restored Loss_Data workbooks match the tracked copies from 9677f67.
+The two restored Loss Data workbooks match the tracked copies from 9677f67.
 The similarly named exports under ../Inductor Design & Selection/Alternate
 Vendor Exports/ contain different data. The Mouser CSV remains missing.
 Loss_Analysis.m now takes lists: inductorFiles and mosfetVendorFiles.

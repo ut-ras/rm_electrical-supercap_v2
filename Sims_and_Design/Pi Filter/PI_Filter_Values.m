@@ -31,7 +31,7 @@ T = table(C_list_uF', R_list_kOhm', a_list', ...
     'VariableNames', {'C_uF', 'R_kOhm', 'a'});
 
 % Keep the tracked solution workbook as a reference and write this sweep beside the script.
-outputFile = fullfile(fileparts(mfilename('fullpath')), 'pi_filter_sweep.xlsx');
+outputFile = fullfile(fileparts(mfilename('fullpath')), 'Pi Filter Sweep.xlsx');
 writetable(T, outputFile, 'WriteMode', 'overwrite');
 
 fprintf('Exported %d valid points to %s\n', height(T), outputFile);

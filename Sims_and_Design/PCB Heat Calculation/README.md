@@ -4,14 +4,14 @@ Use this Python model to estimate MOSFET junction temperatures and screen curren
 
 ## Run it
 
-Open a terminal in `Sims_and_Design/PCB_HeatCalculation` and run the following commands.
+Open a terminal in `Sims_and_Design/PCB Heat Calculation` and run the following commands.
 
 ```sh
 python -m pip install -r requirements.txt
 python main.py
 ```
 
-Edit the settings at the top of [main.py](main.py). Keep [thermal_matrices.npz](thermal_matrices.npz) beside the script. It contains the thermal-response matrices derived from the PCB geometry. [matrix_metadata.json](matrix_metadata.json) records their assumptions. Rebuilding the PCB mesh requires the original engineering package.
+Edit the settings at the top of [main.py](main.py). Keep [Thermal%20Matrices.npz](Thermal%20Matrices.npz) beside the script. It contains the thermal-response matrices derived from the PCB geometry. [Matrix%20Metadata.json](Matrix%20Metadata.json) records their assumptions. Rebuilding the PCB mesh requires the original engineering package.
 
 The script overwrites both CSVs in `results/` each time it runs.
 
@@ -38,4 +38,4 @@ Thermal model: T = Tambient + Z * P, where Z is a matrix of self and mutual ther
 
 The screen evaluates losses at uniform target junction temperature and estimates a heat-balance indicator. It is not the actual equilibrium temperature; very high indicators are failures, not physical temperature predictions. The cold check tests current limits at ambient, not startup dynamics. For every cooling group the detailed model iterates the highest-current command passing both initial checks. Four of 96 selected equilibria still exceed the target slightly. The script does not try lower commands after a failed equilibrium or certify the entire allowed range. Both current constraints and actual converged junction temperature must pass. No firmware limits or fabrication approval should be based on these numbers alone.
 
-The saved [verification record](results/verification.txt) compares this Python rewrite with Lead Review. All 1,760 screening rows and 96 selected equilibrium rows matched in the exported values and flags. In the [default run log](run_log.txt), 92 of the 96 selected cases met the modeled limits. Hardware validation is still needed.
+The saved [verification record](results/verification.txt) compares this Python rewrite with Lead Review. All 1,760 screening rows and 96 selected equilibrium rows matched in the exported values and flags. In the [default run log](Run%20Log.txt), 92 of the 96 selected cases met the modeled limits. Hardware validation is still needed.
