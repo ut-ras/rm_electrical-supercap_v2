@@ -1174,7 +1174,7 @@
 		(uuid "2db1dd02-40e3-48d8-b923-54809aee0c81")
 	)
 	(rectangle
-		(start 49.53 59.69)
+		(start 46.99 59.69)
 		(end 89.535 114.3)
 		(stroke
 			(width 0.635)
@@ -1186,8 +1186,8 @@
 		(uuid "51f5d822-9617-40e2-8844-c980bc95944a")
 	)
 	(rectangle
-		(start 49.53 118.11)
-		(end 107.315 135.89)
+		(start 46.99 117.475)
+		(end 104.775 135.255)
 		(stroke
 			(width 0.635)
 			(type dash)
@@ -1220,7 +1220,7 @@
 		)
 		(uuid "7842d75e-c279-41c3-961b-5317e341cc23")
 	)
-	(text "Midrail Voltage Reference"
+	(text "Auxiliary Voltage Reference"
 		(exclude_from_sim no)
 		(at 88.392 112.141 0)
 		(effects
@@ -1233,7 +1233,7 @@
 	)
 	(text "Test Points"
 		(exclude_from_sim no)
-		(at 66.675 133.985 0)
+		(at 64.135 133.35 0)
 		(effects
 			(font
 				(size 1.905 1.905)
@@ -1480,7 +1480,7 @@
 		(uuid "fdb4b6c1-58d2-4e76-adf9-de50060f0258")
 	)
 	(label "+3V3"
-		(at 73.025 121.92 180)
+		(at 70.485 121.285 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1500,7 +1500,7 @@
 		(uuid "23b3951e-af65-47a1-bc20-fe160f38c4e6")
 	)
 	(label "+12V"
-		(at 57.15 121.92 180)
+		(at 54.61 121.285 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1510,7 +1510,7 @@
 		(uuid "29076b25-40ea-4fb7-b164-cb6ea766d74f")
 	)
 	(label "+2V94"
-		(at 92.075 122.555 180)
+		(at 89.535 121.92 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1714,7 +1714,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 95.25 127.635 0)
+		(at 92.71 127 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -1725,7 +1725,7 @@
 		(fields_autoplaced yes)
 		(uuid "186d4f8a-fb2d-4e3a-86bd-51ac1886684d")
 		(property "Reference" "#PWR057"
-			(at 95.25 133.985 0)
+			(at 92.71 133.35 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1736,7 +1736,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 95.25 132.715 0)
+			(at 92.71 132.08 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1746,7 +1746,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 95.25 127.635 0)
+			(at 92.71 127 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1757,7 +1757,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 95.25 127.635 0)
+			(at 92.71 127 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1768,7 +1768,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 95.25 127.635 0)
+			(at 92.71 127 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1792,7 +1792,7 @@
 	)
 	(symbol
 		(lib_id "Robomaster_Conn:TestPoint_Passive")
-		(at 59.69 123.825 0)
+		(at 57.15 123.19 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -1803,7 +1803,7 @@
 		(fields_autoplaced yes)
 		(uuid "1bdc1c8e-37e7-445a-8e33-e2b06d53393b")
 		(property "Reference" "V_{12}1"
-			(at 61.595 121.6024 0)
+			(at 59.055 120.9674 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1814,7 +1814,7 @@
 			)
 		)
 		(property "Value" "TestPoint"
-			(at 61.595 124.1424 0)
+			(at 59.055 123.5074 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1825,7 +1825,7 @@
 			)
 		)
 		(property "Footprint" "Robomaster_Conn:TP_Passive"
-			(at 64.77 123.825 0)
+			(at 62.23 123.19 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1836,7 +1836,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 64.77 123.825 0)
+			(at 62.23 123.19 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1847,7 +1847,7 @@
 			)
 		)
 		(property "Description" "Test Point"
-			(at 59.69 123.825 0)
+			(at 57.15 123.19 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1858,7 +1858,7 @@
 			)
 		)
 		(property "Cost" ""
-			(at 59.69 123.825 0)
+			(at 57.15 123.19 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1869,7 +1869,7 @@
 			)
 		)
 		(property "Description_1" ""
-			(at 59.69 123.825 0)
+			(at 57.15 123.19 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1880,7 +1880,7 @@
 			)
 		)
 		(property "Distributor" ""
-			(at 59.69 123.825 0)
+			(at 57.15 123.19 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1891,7 +1891,7 @@
 			)
 		)
 		(property "LCSC Part #" ""
-			(at 59.69 123.825 0)
+			(at 57.15 123.19 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1902,7 +1902,7 @@
 			)
 		)
 		(property "Manufacturer" ""
-			(at 59.69 123.825 0)
+			(at 57.15 123.19 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1913,7 +1913,7 @@
 			)
 		)
 		(property "P/N" ""
-			(at 59.69 123.825 0)
+			(at 57.15 123.19 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1924,7 +1924,7 @@
 			)
 		)
 		(property "Sim.Device" ""
-			(at 59.69 123.825 0)
+			(at 57.15 123.19 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1935,7 +1935,7 @@
 			)
 		)
 		(property "Sim.Pins" ""
-			(at 59.69 123.825 0)
+			(at 57.15 123.19 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2154,7 +2154,7 @@
 	)
 	(symbol
 		(lib_id "Robomaster_Conn:TestPoint_Passive")
-		(at 75.565 123.825 0)
+		(at 73.025 123.19 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -2165,7 +2165,7 @@
 		(fields_autoplaced yes)
 		(uuid "21188155-fff1-4237-89a0-b03759ee0ed5")
 		(property "Reference" "V_{3.3}1"
-			(at 78.105 121.6024 0)
+			(at 75.565 120.9674 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2176,7 +2176,7 @@
 			)
 		)
 		(property "Value" "TestPoint"
-			(at 78.105 124.1424 0)
+			(at 75.565 123.5074 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2187,7 +2187,7 @@
 			)
 		)
 		(property "Footprint" "Robomaster_Conn:TP_Passive"
-			(at 80.645 123.825 0)
+			(at 78.105 123.19 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2198,7 +2198,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 80.645 123.825 0)
+			(at 78.105 123.19 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2209,7 +2209,7 @@
 			)
 		)
 		(property "Description" "Test Point"
-			(at 75.565 123.825 0)
+			(at 73.025 123.19 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2220,7 +2220,7 @@
 			)
 		)
 		(property "Cost" ""
-			(at 75.565 123.825 0)
+			(at 73.025 123.19 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2231,7 +2231,7 @@
 			)
 		)
 		(property "Description_1" ""
-			(at 75.565 123.825 0)
+			(at 73.025 123.19 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2242,7 +2242,7 @@
 			)
 		)
 		(property "Distributor" ""
-			(at 75.565 123.825 0)
+			(at 73.025 123.19 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2253,7 +2253,7 @@
 			)
 		)
 		(property "LCSC Part #" ""
-			(at 75.565 123.825 0)
+			(at 73.025 123.19 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2264,7 +2264,7 @@
 			)
 		)
 		(property "Manufacturer" ""
-			(at 75.565 123.825 0)
+			(at 73.025 123.19 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2275,7 +2275,7 @@
 			)
 		)
 		(property "P/N" ""
-			(at 75.565 123.825 0)
+			(at 73.025 123.19 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2286,7 +2286,7 @@
 			)
 		)
 		(property "Sim.Device" ""
-			(at 75.565 123.825 0)
+			(at 73.025 123.19 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2297,7 +2297,7 @@
 			)
 		)
 		(property "Sim.Pins" ""
-			(at 75.565 123.825 0)
+			(at 73.025 123.19 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2516,7 +2516,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 76.2 127 0)
+		(at 73.66 126.365 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -2527,7 +2527,7 @@
 		(fields_autoplaced yes)
 		(uuid "327aac3f-8428-49b0-9268-3489c4d3f40c")
 		(property "Reference" "#PWR041"
-			(at 76.2 133.35 0)
+			(at 73.66 132.715 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2538,7 +2538,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 76.2 132.08 0)
+			(at 73.66 131.445 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2548,7 +2548,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 76.2 127 0)
+			(at 73.66 126.365 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2559,7 +2559,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 76.2 127 0)
+			(at 73.66 126.365 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2570,7 +2570,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 76.2 127 0)
+			(at 73.66 126.365 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3082,7 +3082,7 @@
 	)
 	(symbol
 		(lib_id "Robomaster_Conn:TestPoint_Passive")
-		(at 94.615 124.46 0)
+		(at 92.075 123.825 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3093,7 +3093,7 @@
 		(fields_autoplaced yes)
 		(uuid "8a4f6199-f6c2-4f15-b3e8-0cc9fe62d08f")
 		(property "Reference" "V_{2.94}1"
-			(at 97.155 122.2374 0)
+			(at 94.615 121.6024 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3104,7 +3104,7 @@
 			)
 		)
 		(property "Value" "TestPoint"
-			(at 97.155 124.7774 0)
+			(at 94.615 124.1424 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3115,7 +3115,7 @@
 			)
 		)
 		(property "Footprint" "Robomaster_Conn:TP_Passive"
-			(at 99.695 124.46 0)
+			(at 97.155 123.825 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3126,7 +3126,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 99.695 124.46 0)
+			(at 97.155 123.825 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3137,7 +3137,7 @@
 			)
 		)
 		(property "Description" "Test Point"
-			(at 94.615 124.46 0)
+			(at 92.075 123.825 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3148,7 +3148,7 @@
 			)
 		)
 		(property "Cost" ""
-			(at 94.615 124.46 0)
+			(at 92.075 123.825 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3159,7 +3159,7 @@
 			)
 		)
 		(property "Description_1" ""
-			(at 94.615 124.46 0)
+			(at 92.075 123.825 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3170,7 +3170,7 @@
 			)
 		)
 		(property "Distributor" ""
-			(at 94.615 124.46 0)
+			(at 92.075 123.825 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3181,7 +3181,7 @@
 			)
 		)
 		(property "LCSC Part #" ""
-			(at 94.615 124.46 0)
+			(at 92.075 123.825 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3192,7 +3192,7 @@
 			)
 		)
 		(property "Manufacturer" ""
-			(at 94.615 124.46 0)
+			(at 92.075 123.825 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3203,7 +3203,7 @@
 			)
 		)
 		(property "P/N" ""
-			(at 94.615 124.46 0)
+			(at 92.075 123.825 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3214,7 +3214,7 @@
 			)
 		)
 		(property "Sim.Device" ""
-			(at 94.615 124.46 0)
+			(at 92.075 123.825 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3225,7 +3225,7 @@
 			)
 		)
 		(property "Sim.Pins" ""
-			(at 94.615 124.46 0)
+			(at 92.075 123.825 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3663,7 +3663,7 @@
 	)
 	(symbol
 		(lib_id "power:GNDPWR")
-		(at 60.325 127 0)
+		(at 57.785 126.365 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3674,7 +3674,7 @@
 		(fields_autoplaced yes)
 		(uuid "c54a3476-b5b5-470a-8838-e21fe50992c7")
 		(property "Reference" "#PWR056"
-			(at 60.325 132.08 0)
+			(at 57.785 131.445 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3685,7 +3685,7 @@
 			)
 		)
 		(property "Value" "GNDPWR"
-			(at 60.198 130.81 0)
+			(at 57.658 130.175 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3695,7 +3695,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 60.325 128.27 0)
+			(at 57.785 127.635 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3706,7 +3706,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 60.325 128.27 0)
+			(at 57.785 127.635 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3717,7 +3717,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GNDPWR\" , global ground"
-			(at 60.325 127 0)
+			(at 57.785 126.365 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)

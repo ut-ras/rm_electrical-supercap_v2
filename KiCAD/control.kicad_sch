@@ -7178,7 +7178,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.infineon.com/assets/row/public/documents/24/49/infineon-2edl8x2x-datasheet-en.pdf"
+		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/tlv9041d.pdf?ts=1797369711106&ref_url=https%253A%252F%252Fwww.ti.com%252Fproduct%252FTLV9041D"
 			(at 59.69 44.45 0)
 			(hide yes)
 			(show_name no)
@@ -8579,7 +8579,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.mouser.com/datasheet/3/203/1/PYU_RT_1_TO_0_01_ROHS_L.pdf"
 			(at 95.885 90.805 0)
 			(hide yes)
 			(show_name no)
@@ -8601,7 +8601,7 @@
 				)
 			)
 		)
-		(property "Manufacturer_Part_Number" ""
+		(property "Manufacturer_Part_Number" "RT0603DRE07110KL"
 			(at 95.885 90.805 0)
 			(hide yes)
 			(show_name no)
@@ -8612,7 +8612,7 @@
 				)
 			)
 		)
-		(property "Mouser Part Number" ""
+		(property "Mouser Part Number" "603-RT0603DRE07110KL"
 			(at 95.885 90.805 0)
 			(hide yes)
 			(show_name no)
@@ -10300,7 +10300,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.infineon.com/assets/row/public/documents/24/49/infineon-2edl8x2x-datasheet-en.pdf"
+		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/tlv9041d.pdf?ts=1797369711106&ref_url=https%253A%252F%252Fwww.ti.com%252Fproduct%252FTLV9041D"
 			(at 119.38 94.615 0)
 			(hide yes)
 			(show_name no)
@@ -12592,7 +12592,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.mouser.com/datasheet/3/203/1/PYU_RT_1_TO_0_01_ROHS_L.pdf"
 			(at 95.885 86.995 0)
 			(hide yes)
 			(show_name no)
@@ -12614,7 +12614,7 @@
 				)
 			)
 		)
-		(property "Manufacturer_Part_Number" ""
+		(property "Manufacturer_Part_Number" "RT0603DRE07200KL"
 			(at 95.885 86.995 0)
 			(hide yes)
 			(show_name no)
@@ -12625,7 +12625,7 @@
 				)
 			)
 		)
-		(property "Mouser Part Number" ""
+		(property "Mouser Part Number" "603-RT0603DRE07200KL"
 			(at 95.885 86.995 0)
 			(hide yes)
 			(show_name no)
@@ -14586,7 +14586,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.mouser.com/datasheet/3/203/1/PYU_RT_1_TO_0_01_ROHS_L.pdf"
 			(at 95.885 100.33 0)
 			(hide yes)
 			(show_name no)
@@ -14608,7 +14608,7 @@
 				)
 			)
 		)
-		(property "Manufacturer_Part_Number" ""
+		(property "Manufacturer_Part_Number" "RT0603DRE07200KL"
 			(at 95.885 100.33 0)
 			(hide yes)
 			(show_name no)
@@ -14619,7 +14619,7 @@
 				)
 			)
 		)
-		(property "Mouser Part Number" ""
+		(property "Mouser Part Number" "603-RT0603DRE07200KL"
 			(at 95.885 100.33 0)
 			(hide yes)
 			(show_name no)
