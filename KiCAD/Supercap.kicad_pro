@@ -78,20 +78,20 @@
       ],
       "drc_exclusions": [
         [
-          "silk_edge_clearance|158750000|104563422|55f04b4c-fcdf-473c-9be3-1d3d01d584a9|571e2d06-feb0-469e-b20e-393cd33a7a91",
-          "hanging port"
+          "clearance|105418651|91154073|9a55954a-0a79-4a19-9dce-1182b37b4d23|a6d3647c-d99c-45f0-82eb-e2f5e8f49391",
+          ""
         ],
         [
-          "silk_edge_clearance|158750000|109393422|55f04b4c-fcdf-473c-9be3-1d3d01d584a9|7a471ca9-77eb-4511-be68-6b6e773beb5f",
-          "hanging port"
+          "clearance|105543651|89229073|9b6134ca-7c23-4a11-ac7a-2aa37292c3ac|b24b373c-874e-4188-9669-e31e01b84cdc",
+          ""
         ],
         [
-          "silk_edge_clearance|158750000|118453422|55f04b4c-fcdf-473c-9be3-1d3d01d584a9|663ca166-420a-493d-8691-98d146ed68d2",
-          "hanging port"
+          "clearance|130040000|83417422|ef4ef630-50ff-4f8b-8c45-2623322b020f|201dab71-f737-442c-b150-66c025f515e5",
+          ""
         ],
         [
-          "silk_edge_clearance|158750000|94443422|55f04b4c-fcdf-473c-9be3-1d3d01d584a9|6c8aadb6-04ba-4554-867b-94bfd1dafdbc",
-          "hanging port"
+          "clearance|130040000|85217422|0b0bd51a-f79f-4661-b352-65cc4a2d038a|f0c4cb23-9fda-4e17-8e6c-662db84d3fb0",
+          ""
         ],
         [
           "silk_edge_clearance|85475000|57098922|4e6afdf6-66e3-404d-afef-242c5d46af14|7f35ae1e-566c-45f0-afcc-827d7651e07c",
@@ -102,20 +102,16 @@
           "inductor moment"
         ],
         [
-          "silk_edge_clearance|91440000|106393422|30d138ad-364c-4311-bf7f-a7e35c052a1d|3be3ebb0-da42-4c04-8acf-68f5fc5b88f9",
-          "hanging port"
-        ],
-        [
-          "silk_edge_clearance|91440000|116513422|30d138ad-364c-4311-bf7f-a7e35c052a1d|59c15b62-9efc-4343-9c56-528f4c3135bb",
-          "hanging port"
-        ],
-        [
           "silk_edge_clearance|91440000|90705422|30d138ad-364c-4311-bf7f-a7e35c052a1d|109085a4-826f-4fca-a9ee-6b223f62e8e0",
           "hanging port"
         ],
         [
           "silk_edge_clearance|91440000|99765422|30d138ad-364c-4311-bf7f-a7e35c052a1d|60b49574-be2d-4041-9ce3-efa3a443db3b",
           "hanging port"
+        ],
+        [
+          "silk_over_copper|104651671|62976247|730b36d4-650e-41d9-8b90-1fc9846f318b|c6eb6f61-51bd-4175-9c85-5b2224fcbd05",
+          ""
         ],
         [
           "silk_over_copper|116637000|114560922|8cd0f0f9-23c5-4aa3-a47d-8a352f9a1f4e|3cab35ee-aeea-4756-8587-a96711eb7aba",
@@ -126,7 +122,23 @@
           ""
         ],
         [
+          "silk_over_copper|118656979|72254258|98b6a4af-7c38-4672-9094-788c228abf17|73eb915f-a3ef-4093-a164-53c6ee2f6744",
+          ""
+        ],
+        [
           "silk_over_copper|118772654|95017922|a05fc697-eba4-4475-965b-dad9edc1324b|877dd591-9cbf-4493-b5d4-98cb74ebfc7a",
+          ""
+        ],
+        [
+          "silk_over_copper|131237501|102800000|01074d35-464f-489d-b7f5-23280ca01c4f|af8da749-4de2-4a24-af97-943d4960fce6",
+          ""
+        ],
+        [
+          "silk_over_copper|131237501|104400000|01074d35-464f-489d-b7f5-23280ca01c4f|12d65ea4-7576-4188-b02b-ddec148bf76e",
+          ""
+        ],
+        [
+          "silk_overlap|131237501|103508767|01074d35-464f-489d-b7f5-23280ca01c4f|2e2fe9fe-53e3-4b34-b9c5-5c5408c8f059",
           ""
         ]
       ],
@@ -215,7 +227,7 @@
         "min_track_width": 0.0,
         "min_via_annular_width": 0.1,
         "min_via_diameter": 0.5,
-        "solder_mask_to_copper_clearance": 0.0,
+        "solder_mask_to_copper_clearance": 0.005,
         "use_height_for_length_calcs": true
       },
       "teardrop_options": [
@@ -311,7 +323,7 @@
       "internal_id": "",
       "mfg": "",
       "mpn": "",
-      "sch_revision": ""
+      "sch_revision": "C"
     },
     "layer_pairs": [],
     "layer_presets": [],
@@ -331,7 +343,20 @@
     "equivalence_files": []
   },
   "erc": {
-    "erc_exclusions": [],
+    "erc_exclusions": [
+      [
+        "power_pin_not_driven|2197100|704850|ce464373-1396-49b5-8974-a8ac15e8a213|00000000-0000-0000-0000-000000000000|/98ee8313-37ab-4329-91ab-b5710476f82f|/98ee8313-37ab-4329-91ab-b5710476f82f|",
+        ""
+      ],
+      [
+        "power_pin_not_driven|2197100|946150|4f9f843e-ef71-4d62-9683-3c3c8b69ac8f|00000000-0000-0000-0000-000000000000|/98ee8313-37ab-4329-91ab-b5710476f82f|/98ee8313-37ab-4329-91ab-b5710476f82f|",
+        ""
+      ],
+      [
+        "power_pin_not_driven|336550|857250|b1a1a799-402f-443b-9e27-601c2d752177|00000000-0000-0000-0000-000000000000|/98ee8313-37ab-4329-91ab-b5710476f82f/ee005c00-ec4f-437e-b20a-795d960ff7e7|/98ee8313-37ab-4329-91ab-b5710476f82f/ee005c00-ec4f-437e-b20a-795d960ff7e7|",
+        ""
+      ]
+    ],
     "meta": {
       "version": 0
     },
@@ -514,7 +539,7 @@
       "different_unit_net": "error",
       "duplicate_reference": "error",
       "duplicate_sheet_names": "error",
-      "endpoint_off_grid": "warning",
+      "endpoint_off_grid": "ignore",
       "extra_units": "error",
       "field_name_whitespace": "warning",
       "footprint_filter": "ignore",
@@ -645,7 +670,7 @@
       "method": 0,
       "sort_order": 0
     },
-    "bom_export_filename": "${PROJECTNAME}.csv",
+    "bom_export_filename": "",
     "bom_fmt_presets": [],
     "bom_fmt_settings": {
       "field_delimiter": ",",
@@ -881,7 +906,7 @@
         "uuid": "98ee8313-37ab-4329-91ab-b5710476f82f"
       }
     ],
-    "used_designators": "Y1,C_{d}2,C_{smooth}3,C_{smooth}8-9,C_{smooth}11-12,IC1-6,R1-2,C_{byp}2-3,C_{RC}2,V_{12}2-3,C_{D4}1,J1,J5,C_{BYP}2,C_{filter}1,C_{filter}3,C_{D3}1,C1,U1,U4-5,R_{PU}2,R_{PU}4-7,C_{l}2,#PWR4-15,#PWR18,#PWR20,#PWR36-58,PS1,R_{ref}2-3,H1-4,L_{bulk}2,V_{3.3}2,TP1,C_{FB}2-3,R_{RC}2-4,J_{SPI}1,J_{flash}2,R_{IA}1-2,J_{UART}2,V_{GND}2,R_{filter}4,SW1,C_{sc}1",
+    "used_designators": "Y1,R_{ref}2-3,H1-5,C_{d}2,J1,J5,IC1-6,C_{smooth}3,C_{smooth}8-12,R1-2,V_{12}2-3,C_{D4}1,C_{byp}2-3,C_{RC}2,C_{BYP}2,C_{filter}1,C_{filter}3-4,C1,R_{FB}2,C_{D3}1,C_{sc}1,OA2,R_{gnd}2,R_{PU}2,R_{PU}4-7,C_{l}2,#PWR4-15,#PWR18,#PWR20-21,#PWR36-59,U1,U4-5,SW1,PS1,L_{bulk}2,V_{3.3}2,TP1,C_{FB}2-3,R_{RC}2-4,J_{SPI}1,J_{flash}2,R_{IA}1-2,J_{UART}2,V_{GND}2,R_{filter}4,R_{in+}2,R_{in\\-}2",
     "variants": []
   },
   "sheets": [

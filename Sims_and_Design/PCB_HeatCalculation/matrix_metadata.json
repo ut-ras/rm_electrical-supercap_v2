@@ -1,0 +1,86 @@
+{
+  "A_board": {
+    "name": "A_board",
+    "step": 0.5,
+    "options": {
+      "h": 10.0,
+      "areal_R": 0.0007,
+      "copper_um": 35.0,
+      "plating_um": 25.0,
+      "source_fraction": 0.85,
+      "rjc": 1.4,
+      "patches": []
+    },
+    "nodes": 88236,
+    "patches": {},
+    "capacity_J_K": 17.546371531249996,
+    "elapsed_s": 3.289092295000046,
+    "energy_W": 4.691247390553599e-12,
+    "residual_W": 5.684341886080802e-14,
+    "reciprocity_K_W": 5.3290705182007514e-14
+  },
+  "E_ground_pad": {
+    "name": "E_ground_pad",
+    "step": 0.5,
+    "options": {
+      "h": 10.0,
+      "areal_R": 0.0007,
+      "copper_um": 35.0,
+      "plating_um": 25.0,
+      "source_fraction": 0.85,
+      "rjc": 1.4,
+      "patches": [
+        "back_left",
+        "back_right"
+      ]
+    },
+    "nodes": 88237,
+    "patches": {
+      "back_left": {
+        "area_mm2": 208.99999999999997,
+        "blocked_cells": 0,
+        "layer": 3
+      },
+      "back_right": {
+        "area_mm2": 114.99999999999999,
+        "blocked_cells": 0,
+        "layer": 3
+      }
+    },
+    "capacity_J_K": 17.546371531249996,
+    "elapsed_s": 3.427674708000268,
+    "energy_W": 4.6425085997725546e-12,
+    "residual_W": 8.909160301856511e-14,
+    "reciprocity_K_W": 5.684341886080802e-14
+  },
+  "new_ground": {
+    "options": {
+      "h": 10.0,
+      "areal_R": 0.0001,
+      "copper_um": 70.0,
+      "plating_um": 25.0,
+      "source_fraction": 0.85,
+      "rjc": 1.4,
+      "patches": [
+        "back_left_new",
+        "back_right_new"
+      ]
+    },
+    "nodes": 88237,
+    "patches": {
+      "back_left_new": {
+        "area_mm2": 250.0,
+        "blocked_cells": 0,
+        "layer": 3
+      },
+      "back_right_new": {
+        "area_mm2": 130.0,
+        "blocked_cells": 0,
+        "layer": 3
+      }
+    },
+    "energy_W": 1.935562821131498e-12,
+    "residual_W": 1.7053025658242404e-13,
+    "reciprocity_K_W": 1.0658141036401503e-13
+  }
+}
