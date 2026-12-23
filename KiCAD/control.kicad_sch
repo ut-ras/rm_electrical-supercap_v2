@@ -12480,7 +12480,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "9da13265-cbb4-48f3-98e4-7926ca749a55")
-		(property "Reference" "SW1"
+		(property "Reference" "SW_{RST}1"
 			(at 195.58 145.4149 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12544,7 +12544,7 @@
 		(instances
 			(project "Supercap"
 				(path "/98ee8313-37ab-4329-91ab-b5710476f82f/ee005c00-ec4f-437e-b20a-795d960ff7e7"
-					(reference "SW1")
+					(reference "SW_{RST}1")
 					(unit 1)
 				)
 			)

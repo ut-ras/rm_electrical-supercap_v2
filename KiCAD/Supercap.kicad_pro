@@ -82,6 +82,22 @@
           ""
         ],
         [
+          "clearance|130040000|85217422|0b0bd51a-f79f-4661-b352-65cc4a2d038a|f0c4cb23-9fda-4e17-8e6c-662db84d3fb0",
+          ""
+        ],
+        [
+          "clearance|96483651|90129073|a6d3647c-d99c-45f0-82eb-e2f5e8f49391|9a55954a-0a79-4a19-9dce-1182b37b4d23",
+          ""
+        ],
+        [
+          "clearance|96608651|88204073|b24b373c-874e-4188-9669-e31e01b84cdc|9b6134ca-7c23-4a11-ac7a-2aa37292c3ac",
+          ""
+        ],
+        [
+          "copper_sliver|109051486|58285998|00000000-0000-0000-0000-000000000000|In2.Cu",
+          ""
+        ],
+        [
           "silk_edge_clearance|85475000|57098922|4e6afdf6-66e3-404d-afef-242c5d46af14|7f35ae1e-566c-45f0-afcc-827d7651e07c",
           "inductor moment"
         ],
@@ -94,7 +110,7 @@
           ""
         ],
         [
-          "silk_over_copper|118648107|95413422|4fd8a870-9fdd-4516-b536-2d3de4e6544f|877dd591-9cbf-4493-b5d4-98cb74ebfc7a",
+          "silk_over_copper|118648107|95413422|4fd8a870-9fdd-4516-b536-2d3de4e6544f|a5d1bfef-0bfc-4f8c-99b9-cc931f652b9e",
           ""
         ],
         [
@@ -102,7 +118,7 @@
           ""
         ],
         [
-          "silk_over_copper|118772654|95017922|a05fc697-eba4-4475-965b-dad9edc1324b|877dd591-9cbf-4493-b5d4-98cb74ebfc7a",
+          "silk_over_copper|118747654|95012211|a05fc697-eba4-4475-965b-dad9edc1324b|a5d1bfef-0bfc-4f8c-99b9-cc931f652b9e",
           ""
         ]
       ],
